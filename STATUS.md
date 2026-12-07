@@ -1,13 +1,13 @@
 # 订阅状态
 
-- 更新时间：2026-12-07 04:28 (北京时间)
-- 源条目：626，去重后 624，存活 357
-- 最终频道：353 个，其中高清（720p+）56 个
-- 本轮耗时：42 秒
+- 更新时间：2026-12-07 10:33 (北京时间)
+- 源条目：662，去重后 660，存活 391
+- 最终频道：387 个，其中高清（720p+）59 个
+- 本轮耗时：98 秒
 
 ## 来源
-- https://iptv-org.github.io/iptv/countries/cn.m3u -> 153
+- https://iptv-org.github.io/iptv/countries/cn.m3u -> 156
 - https://iptv-org.github.io/iptv/countries/hk.m3u -> 18
 - https://iptv-org.github.io/iptv/countries/tw.m3u -> 32
-- https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u -> 300
+- https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u -> 333
 - https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u -> 123
