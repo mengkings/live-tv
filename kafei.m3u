@@ -1,10 +1,62 @@
 #EXTM3U x-tvg-url=""
-# 咖啡直播 动态订阅 生成于 2026-12-10 10:39 共2路
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v343.jpg" group-title="咖啡直播·韩篮甲",韩篮甲 大邱石油公社飞马 vs 原州东浦新世代 [直播8·直播中]
+# 咖啡直播 动态订阅 生成于 2026-12-11 04:11 共15路
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/422-v8497.jpg" group-title="咖啡直播·NBA",NBA 掘金 vs 勇士 [中文解说18·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/3933756.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v532.jpg" group-title="咖啡直播·韩篮甲",韩篮甲 大邱石油公社飞马 vs 原州东浦新世代 [原声1·直播中]
+https://hdl4.hzzdkj.cn/live/81852058.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/423-v8484.jpg" group-title="咖啡直播·NBA",NBA 火箭 vs 快船 [中文解说19·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3933756.m3u8?txSecret=8e2a46070b0ea85d49376d9e8d47b74e&txTime=6B1BD288
+https://hdl4.hzzdkj.cn/live/54978538.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/421-v8505.jpg" group-title="咖啡直播·NBA",NBA 爵士 vs 湖人 [中文解说17·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hdl4.hzzdkj.cn/live/59204987.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v373.jpg" group-title="咖啡直播·NBA",NBA 掘金 vs 勇士 [直播5·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3962057.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/16-v292.jpg" group-title="咖啡直播·NBA",NBA 火箭 vs 快船 [直播16·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3962054.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/14-v312.jpg" group-title="咖啡直播·NBA",NBA 雷霆 vs 太阳 [直播14·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3962052.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v294.jpg" group-title="咖啡直播·NBA",NBA 爵士 vs 湖人 [直播15·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3962055.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v485.jpg" group-title="咖啡直播·NBA",NBA 掘金 vs 勇士 [原声5·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-2-3962057.m3u8?txSecret=3a279a015cf18ac9c4b7ce4babc57aae&txTime=6B1CC919
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v332.jpg" group-title="咖啡直播·NBA",NBA 森林狼 vs 国王 [直播4·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3962059.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/206-v521.jpg" group-title="咖啡直播·NBA",NBA 火箭 vs 快船 [原声2·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=36749a88cb39fdf07396747be5e9f427&txTime=6B1CC919
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v515.jpg" group-title="咖啡直播·NBA",NBA 爵士 vs 湖人 [原声4·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-2-3962055.m3u8?txSecret=0d38bac1912e5218e4ff31f473d731fb&txTime=6B1CC919
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/222-v302.jpg" group-title="咖啡直播·NBA",NBA 雷霆 vs 太阳 [原声18·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-2-3962052.m3u8?txSecret=3374f8668768db1b0ab5e9717ad1b9cc&txTime=6B1CC919
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/214-v388.jpg" group-title="咖啡直播·NBA",NBA 森林狼 vs 国王 [原声10·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-2-3962059.m3u8?txSecret=d553b50539d8dc1205bf0d49f7587b2a&txTime=6B1CC919
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/17-v282.jpg" group-title="咖啡直播·墨西超",墨西超 蓝十字 vs 瓜达拉哈拉 [直播17·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4676727.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/221-v311.jpg" group-title="咖啡直播·墨西超",墨西超 蓝十字 vs 瓜达拉哈拉 [原声17·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-1-4676727.m3u8?txSecret=2d4dae8b69d8e3d59d3da6d90ac02e7e&txTime=6B1CC919

@@ -1,2 +1,15 @@
-韩篮甲 大邱石油公社飞马 vs 原州东浦新世代 [直播8·直播中],https://hello.ooo0ooo.top/live/3933756.m3u8
-韩篮甲 大邱石油公社飞马 vs 原州东浦新世代 [原声1·直播中],https://pul-tenm.gkykp.com/live/sd-2-3933756.m3u8?txSecret=8e2a46070b0ea85d49376d9e8d47b74e&txTime=6B1BD288
+NBA 掘金 vs 勇士 [中文解说18·直播中],https://hdl4.hzzdkj.cn/live/81852058.m3u8
+NBA 火箭 vs 快船 [中文解说19·直播中],https://hdl4.hzzdkj.cn/live/54978538.m3u8
+NBA 爵士 vs 湖人 [中文解说17·直播中],https://hdl4.hzzdkj.cn/live/59204987.m3u8
+NBA 掘金 vs 勇士 [直播5·直播中],https://hello.ooo0ooo.top/live/3962057.m3u8
+NBA 火箭 vs 快船 [直播16·直播中],https://hello.ooo0ooo.top/live/3962054.m3u8
+NBA 雷霆 vs 太阳 [直播14·直播中],https://hello.ooo0ooo.top/live/3962052.m3u8
+NBA 爵士 vs 湖人 [直播15·直播中],https://hello.ooo0ooo.top/live/3962055.m3u8
+NBA 掘金 vs 勇士 [原声5·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3962057.m3u8?txSecret=3a279a015cf18ac9c4b7ce4babc57aae&txTime=6B1CC919
+NBA 森林狼 vs 国王 [直播4·直播中],https://hello.ooo0ooo.top/live/3962059.m3u8
+NBA 火箭 vs 快船 [原声2·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3962054.m3u8?txSecret=36749a88cb39fdf07396747be5e9f427&txTime=6B1CC919
+NBA 爵士 vs 湖人 [原声4·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3962055.m3u8?txSecret=0d38bac1912e5218e4ff31f473d731fb&txTime=6B1CC919
+NBA 雷霆 vs 太阳 [原声18·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3962052.m3u8?txSecret=3374f8668768db1b0ab5e9717ad1b9cc&txTime=6B1CC919
+NBA 森林狼 vs 国王 [原声10·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3962059.m3u8?txSecret=d553b50539d8dc1205bf0d49f7587b2a&txTime=6B1CC919
+墨西超 蓝十字 vs 瓜达拉哈拉 [直播17·直播中],https://hello.ooo0ooo.top/live/4676727.m3u8
+墨西超 蓝十字 vs 瓜达拉哈拉 [原声17·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4676727.m3u8?txSecret=2d4dae8b69d8e3d59d3da6d90ac02e7e&txTime=6B1CC919
