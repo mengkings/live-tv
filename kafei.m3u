@@ -1,10 +1,14 @@
 #EXTM3U x-tvg-url=""
-# 咖啡直播 动态订阅 生成于 2026-12-14 08:08 共2路
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v349.jpg" group-title="咖啡直播·女足协杯",女足协杯 辽宁沈北禾丰女足 vs 长春大众卓越女足 [直播4·直播中]
+# 咖啡直播 动态订阅 生成于 2026-12-15 05:29 共3路
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/429-v8448.jpg" group-title="咖啡直播·NBA",NBA 鹈鹕 vs 湖人 [中文解说25·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/4679195.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v552.jpg" group-title="咖啡直播·女足协杯",女足协杯 辽宁沈北禾丰女足 vs 长春大众卓越女足 [原声1·直播中]
+https://hdl4.hzzdkj.cn/live/59468501.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v389.jpg" group-title="咖啡直播·NBA",NBA 鹈鹕 vs 湖人 [直播1·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-1-4679195.m3u8?txSecret=9c240c94b497ebc5bdfc248eb8e7a975&txTime=6B20F4E8
+https://hello.ooo0ooo.top/live/3931807.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/218-v377.jpg" group-title="咖啡直播·NBA",NBA 鹈鹕 vs 湖人 [原声14·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=92990944c7ff630f4e2c556453dc0d1f&txTime=6B222160
