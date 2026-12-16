@@ -1,3 +1,14 @@
-NBA 鹈鹕 vs 湖人 [中文解说25·直播中],https://hdl4.hzzdkj.cn/live/59468501.m3u8
-NBA 鹈鹕 vs 湖人 [直播1·直播中],https://hello.ooo0ooo.top/live/3931807.m3u8
-NBA 鹈鹕 vs 湖人 [原声14·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3931807.m3u8?txSecret=92990944c7ff630f4e2c556453dc0d1f&txTime=6B222160
+NBA 马刺 vs 骑士 [中文解说13·直播中],https://hdl4.hzzdkj.cn/live/99897223.m3u8
+NBA 马刺 vs 骑士 [直播2·直播中],https://hello.ooo0ooo.top/live/3931808.m3u8
+NBA 马刺 vs 骑士 [原声13·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3931808.m3u8?txSecret=f717852858c576537e3a57c4f794b8fa&txTime=6B233A29
+哥伦杯 卡利美洲 vs 云斯卡尔达斯 [直播1·直播中],https://hello.ooo0ooo.top/live/4678924.m3u8
+哥伦杯 卡利美洲 vs 云斯卡尔达斯 [原声11·直播中],https://pul-tenm.gkykp.com/live/sd-1-4678924.m3u8?txSecret=c349cdcc6f85ba780ae5950d0a9317bd&txTime=6B233A29
+NCAA 北卡罗莱纳州立大学 vs 北卡罗莱纳大学 [直播3·直播中],https://hello.ooo0ooo.top/live/3952005.m3u8
+NCAA 特拉华州立大学 vs 康涅狄格大学 [原声8·直播中],https://pul-tenm.gkykp.com/live/sd-2-3951985.m3u8?txSecret=0e6310ac802d41d71bafc0b291750814&txTime=6B233A29
+NCAA 德雷塞尔大学 vs 匹兹堡大学 [直播10·直播中],https://hello.ooo0ooo.top/live/3952157.m3u8
+NCAA 坎贝尔大学 vs 杜克大学 [直播12·直播中],https://hello.ooo0ooo.top/live/3953306.m3u8
+NCAA 特拉华州立大学 vs 康涅狄格大学 [直播11·直播中],https://hello.ooo0ooo.top/live/3951985.m3u8
+NCAA 奥本大学 vs 中田纳西州立大学 [直播15·直播中],https://hello.ooo0ooo.top/live/3953172.m3u8
+NCAA 德雷塞尔大学 vs 匹兹堡大学 [原声7·直播中],https://pul-tenm.gkykp.com/live/sd-2-3952157.m3u8?txSecret=84c679c1effc7fda30636f4c93d3f390&txTime=6B232948
+NCAA 北卡罗莱纳州立大学 vs 北卡罗莱纳大学 [原声1·直播中],https://pul-tenm.gkykp.com/live/sd-2-3952005.m3u8?txSecret=c2cc01cf0e2a0cf30b44802707d9a972&txTime=6B233939
+NCAA 坎贝尔大学 vs 杜克大学 [原声9·直播中],https://pul-tenm.gkykp.com/live/sd-2-3953306.m3u8?txSecret=d82f8ebb18a1746ad020128fd74e0b7e&txTime=6B233A29
