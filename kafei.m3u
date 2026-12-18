@@ -1,34 +1,14 @@
 #EXTM3U x-tvg-url=""
-# 咖啡直播 动态订阅 生成于 2026-12-17 23:46 共8路
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v382.jpg" group-title="咖啡直播·NCAA",NCAA 伊利诺州立大学 vs 莫瑞州立大学 [直播7·直播中]
+# 咖啡直播 动态订阅 生成于 2026-12-18 04:14 共3路
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v382.jpg" group-title="咖啡直播·NBA",NBA 老鹰 vs 掘金 [直播6·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/3952289.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/5-v406.jpg" group-title="咖啡直播·巴西甲",巴西甲 弗拉门戈 vs 保利斯塔诺 [直播5·直播中]
+https://hello.ooo0ooo.top/live/3931825.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v581.jpg" group-title="咖啡直播·NBA",NBA 老鹰 vs 掘金 [原声1·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/3939711.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/206-v569.jpg" group-title="咖啡直播·巴西甲",巴西甲 尤尼奥科林蒂安 vs 圣荷塞 [原声2·直播中]
+https://pul-tenm.gkykp.com/live/hd-en-2-3931825.m3u8?txSecret=9a18e34eac01bdfe6e1b39d89840f689&txTime=6B260410
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/822-v7.jpg" group-title="咖啡直播·NBA",NBA 老鹰 vs 掘金 [高清6·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939794.m3u8?txSecret=cdabf4b4ac4bbe9769162cca52690b9f&txTime=6B25C540
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v580.jpg" group-title="咖啡直播·巴西甲",巴西甲 弗拉门戈 vs 保利斯塔诺 [原声1·直播中]
-#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939711.m3u8?txSecret=c5e815b196f77883b805660e0455f4cc&txTime=6B25C540
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v372.jpg" group-title="咖啡直播·巴西甲",巴西甲 尤尼奥科林蒂安 vs 圣荷塞 [直播2·直播中]
-#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/3939794.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/1-v406.jpg" group-title="咖啡直播·巴西甲",巴西甲 博塔弗戈 vs 科林蒂安 [直播1·直播中]
-#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/3939780.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v559.jpg" group-title="咖啡直播·巴西甲",巴西甲 博塔弗戈 vs 科林蒂安 [原声4·直播中]
-#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939780.m3u8?txSecret=4dc5da625529085c7a77c47fc4ba9bc5&txTime=6B25C540
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/210-v484.jpg" group-title="咖啡直播·NCAA",NCAA 伊利诺州立大学 vs 莫瑞州立大学 [原声6·直播中]
-#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3952289.m3u8?txSecret=44df68c878b3a890589fc7cab6e05fed&txTime=6B25C540
+https://hello.ooo0ooo.top/play/3931825.m3u8
