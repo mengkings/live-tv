@@ -1,240 +1,168 @@
 #!/usr/bin/env python3
-"""Aggregate public live-TV playlists into one subscription file.
-
-- Pulls several public, community-maintained m3u sources.
-- Dedupes by channel, liveness-checks every stream, drops dead ones.
-- Prefers the highest real resolution (probes HLS master playlists).
-- Writes live.m3u (players) + live.txt (TVBox style) + STATUS.md.
-
-Stdlib only. Run: python3 scripts/aggregate.py
+"""孟伟自用直播聚合: 多源合并, 每台保留 3-5 个可切换源, 画质排序, 死链剔除.
+输出 live.m3u (同台多条目) + live.txt (TVBox: 频道,url1#url2#url3) + STATUS.md
 """
-import concurrent.futures as cf
-import json
-import re
-import sys
-import time
-import urllib.request
-import urllib.error
+import concurrent.futures as cf, json, re, sys, time, urllib.request
 from datetime import datetime, timezone, timedelta
-
-UA = {"User-Agent": "VLC/3.0.20 LibVLC/3.0.20"}
-
-SOURCES = [
-    "https://iptv-org.github.io/iptv/countries/cn.m3u",
-    "https://iptv-org.github.io/iptv/countries/hk.m3u",
-    "https://iptv-org.github.io/iptv/countries/tw.m3u",
-    "https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u",
-    "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+UA={"User-Agent":"VLC/3.0.20 LibVLC/3.0.20"}
+SOURCES=[
+ "https://iptv-org.github.io/iptv/countries/cn.m3u",
+ "https://iptv-org.github.io/iptv/countries/hk.m3u",
+ "https://iptv-org.github.io/iptv/countries/tw.m3u",
+ "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
+ "https://cdn.jsdelivr.net/gh/YanG-1989/m3u@main/Gather.m3u",
+ "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+ "https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u",
+ "https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u",
+ "https://cdn.jsdelivr.net/gh/yang-789/m3u@main/Migu.m3u",
 ]
-
-CHECK_TIMEOUT = 6
-PROBE_TIMEOUT = 5
-WORKERS = 60
-
-
-def fetch_text(url, timeout=15, limit=2_000_000):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read(limit).decode("utf-8", "ignore")
-
-
-ATTR_RE = re.compile(r'(\S+?)="([^"]*)"')
-
-
+SPORTS_SRC="https://iptv-org.github.io/iptv/categories/sports.m3u"
+KAFEI_TXT="https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt"
+MAX_PER_CHANNEL=5
+WORKERS=80
+def fetch(url,timeout=25,limit=4_000_000):
+    req=urllib.request.Request(url,headers=UA)
+    with urllib.request.urlopen(req,timeout=timeout) as r:
+        return r.read(limit).decode("utf-8","ignore")
+ATTR=re.compile(r'(\S+?)="([^"]*)"')
 def parse_m3u(text):
-    entries = []
-    lines = [ln.strip() for ln in text.splitlines()]
-    i = 0
-    while i < len(lines):
-        ln = lines[i]
-        if ln.startswith("#EXTINF"):
-            attrs = dict(ATTR_RE.findall(ln))
-            name = ln.rsplit(",", 1)[-1].strip()
-            url = ""
-            j = i + 1
-            while j < len(lines):
-                if lines[j].startswith("#"):
-                    j += 1
-                    continue
-                url = lines[j]
-                break
+    out=[];lines=[l.strip() for l in text.splitlines()];i=0
+    while i<len(lines):
+        if lines[i].startswith("#EXTINF"):
+            attrs=dict(ATTR.findall(lines[i]));name=lines[i].rsplit(",",1)[-1].strip();url="";j=i+1
+            while j<len(lines):
+                if lines[j].startswith("#"): j+=1;continue
+                url=lines[j];break
             if url.startswith("http"):
-                entries.append({
-                    "name": name,
-                    "url": url,
-                    "group": attrs.get("group-title", "").strip(),
-                    "logo": attrs.get("tvg-logo", "").strip(),
-                    "tvgid": attrs.get("tvg-id", "").strip(),
-                })
-            i = j
-        i += 1
-    return entries
-
-
-NOISE_RE = re.compile(
-    r"[\[\(（【].*?[\]\)）】]|高清|标清|超清|蓝光|\bFHD\b|\bHD\b|\bSD\b|1080p|720p|4k|2160p|[-_\s]+$",
-    re.I,
-)
-
-
-def channel_key(name):
-    k = NOISE_RE.sub("", name)
-    k = re.sub(r"\s+", "", k).upper()
-    return k or name.upper()
-
-
-def hint_score(entry):
-    s = (entry["name"] + " " + entry["url"]).lower()
-    if "2160" in s or "4k" in s:
-        return 4
-    if "1080" in s or "fhd" in s:
-        return 3
-    if "720" in s or "hd" in s:
-        return 2
-    if "576" in s or "480" in s or "360" in s:
-        return 1
+                out.append({"name":name,"url":url,"group":attrs.get("group-title","").strip(),"logo":attrs.get("tvg-logo","").strip(),"tvgid":attrs.get("tvg-id","").strip()})
+            i=j
+        i+=1
+    return out
+NOISE=re.compile(r"[\[\(（【].*?[\]\)）】]|高清|标清|超清|蓝光|综合|财经|综艺|中文国际|体育赛事|电影|国防军事|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|农业农村|\bFHD\b|\bHD\b|\bSD\b|1080p|720p|2160p|4k|「.*?」|[-_\s]+$",re.I)
+def norm_name(name):
+    n=name.strip()
+    m=re.match(r"(?i)CCTV[-\s]?(\d{1,2})\+?",n)
+    if m: return "CCTV"+m.group(1)+("+" if "+" in n[:8] else "")
+    if re.match(r"(?i)CCTV[-\s]?5\+",n): return "CCTV5+"
+    return NOISE.sub("",n).strip() or n
+def key_of(name): return re.sub(r"\s+","",norm_name(name)).upper()
+def group_of(e):
+    n,g=e["name"],e["group"]
+    if "咪咕" in n or "咪咕" in g: return "咪咕体育"
+    if "NBA" in n.upper(): return "NBA"
+    if norm_name(n).startswith("CCTV") or "央视" in g or "CGTN" in n.upper(): return "央视"
+    if "山东" in n: return "山东"
+    if "凤凰" in n or any(k in g for k in ["港澳台","香港","台湾","澳门"]) or any(k in n for k in ["TVB","翡翠","明珠","华视","中视","台视","民视","东森","三立","纬来","八大"]): return "港澳台"
+    if "卫视" in n: return "卫视"
+    if any(k in n for k in ["体育","足球","篮球","赛事","五星体育","劲爆"]): return "体育"
+    return g or "其他"
+GROUP_ORDER=["央视","卫视","山东","体育","咪咕体育","NBA","赛事直播","港澳台","地方","其他"]
+def hint(e):
+    s=(e["name"]+" "+e["url"]).lower()
+    if "2160" in s or "4k" in s: return 4
+    if "1080" in s or "fhd" in s: return 3
+    if "720" in s or "hd" in s: return 2
+    if any(x in s for x in ["576","480","360"]): return 1
     return 0
-
-
-def check_alive(url):
+def check(url):
     try:
-        req = urllib.request.Request(url, headers={**UA, "Range": "bytes=0-2047"})
-        with urllib.request.urlopen(req, timeout=CHECK_TIMEOUT) as r:
-            if r.status not in (200, 206):
-                return False
-            chunk = r.read(2048)
-            return len(chunk) > 0
-    except Exception:
-        return False
-
-
-RES_RE = re.compile(r"RESOLUTION=(\d+)x(\d+)")
-
-
-def probe_height(url):
-    if ".m3u8" not in url:
-        return 0
+        req=urllib.request.Request(url,headers={**UA,"Range":"bytes=0-2047"})
+        with urllib.request.urlopen(req,timeout=6) as r:
+            return r.status in (200,206) and len(r.read(2048))>0
+    except Exception: return False
+RES=re.compile(r"RESOLUTION=(\d+)x(\d+)"); BW=re.compile(r"BANDWIDTH=(\d+)")
+def probe(url):
+    if ".m3u8" not in url: return (0,0)
     try:
-        req = urllib.request.Request(url, headers=UA)
-        with urllib.request.urlopen(req, timeout=PROBE_TIMEOUT) as r:
-            text = r.read(65536).decode("utf-8", "ignore")
-        heights = [int(h) for _, h in RES_RE.findall(text)]
-        return max(heights) if heights else 0
-    except Exception:
-        return 0
-
-
-def tier_of(height, hint):
-    if height >= 1000 or hint >= 4:
-        return 4
-    if height >= 700 or hint == 3:
-        return 3
-    if height >= 400 or hint == 2:
-        return 2
-    if height > 0 or hint == 1:
-        return 1
+        req=urllib.request.Request(url,headers=UA)
+        with urllib.request.urlopen(req,timeout=5) as r: t=r.read(65536).decode("utf-8","ignore")
+        hs=[int(h) for _,h in RES.findall(t)]; bws=[int(b) for b in BW.findall(t)]
+        return (max(hs) if hs else 0, max(bws) if bws else 0)
+    except Exception: return (0,0)
+def tier(h,hintv):
+    if h>=2000 or hintv>=4: return 5
+    if h>=1000: return 4
+    if h>=700 or hintv==3: return 3
+    if h>=400 or hintv==2: return 2
+    if h>0 or hintv==1: return 1
     return 0
-
-
-GROUP_PRIORITY = ["央视", "CCTV", "卫视", "港澳台", "香港", "台湾", "澳门"]
-
-
-def group_rank(group):
-    for i, kw in enumerate(GROUP_PRIORITY):
-        if kw.lower() in group.lower():
-            return i
-    return len(GROUP_PRIORITY)
-
-
 def main():
-    started = time.time()
-    all_entries = []
-    source_stats = {}
+    t0=time.time(); entries=[]; stats={}
     for src in SOURCES:
         try:
-            text = fetch_text(src)
-            ents = parse_m3u(text)
-            source_stats[src] = len(ents)
-            all_entries.extend(ents)
-            print(f"[source] {src} -> {len(ents)} entries", flush=True)
-        except Exception as e:
-            source_stats[src] = f"FAILED: {e}"
-            print(f"[source] {src} FAILED: {e}", flush=True)
-
-    seen_url = set()
-    uniq = []
-    for e in all_entries:
-        if e["url"] in seen_url:
-            continue
-        seen_url.add(e["url"])
-        uniq.append(e)
-    print(f"[dedupe] {len(all_entries)} -> {len(uniq)} unique urls", flush=True)
-
-    with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex:
-        results = list(ex.map(lambda e: check_alive(e["url"]), uniq))
-    alive_entries = [e for e, ok in zip(uniq, results) if ok]
-    print(f"[check] alive {len(alive_entries)} / {len(uniq)}", flush=True)
-
-    with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex:
-        heights = list(ex.map(lambda e: probe_height(e["url"]), alive_entries))
-    for e, h in zip(alive_entries, heights):
-        e["height"] = h
-        e["tier"] = tier_of(h, hint_score(e))
-
-    best = {}
-    for e in alive_entries:
-        key = channel_key(e["name"])
-        cur = best.get(key)
-        if cur is None or (e["tier"], e["height"]) > (cur["tier"], cur["height"]):
-            best[key] = e
-    channels = sorted(
-        best.values(),
-        key=lambda e: (group_rank(e["group"]), e["group"], e["name"]),
-    )
-    print(f"[channels] {len(channels)} channels kept", flush=True)
-
-    now = datetime.now(timezone(timedelta(hours=8)))
-    header = f'#EXTM3U x-tvg-url="" generated="{now.strftime("%Y-%m-%d %H:%M")} CST"'
-    lines = [header]
-    txt_lines = []
-    last_group = None
-    for e in channels:
-        group = e["group"] or "其他"
-        attrs = []
-        if e["tvgid"]:
-            attrs.append(f'tvg-id="{e["tvgid"]}"')
-        if e["logo"]:
-            attrs.append(f'tvg-logo="{e["logo"]}"')
-        attrs.append(f'group-title="{group}"')
-        lines.append(f'#EXTINF:-1 {" ".join(attrs)},{e["name"]}')
-        lines.append(e["url"])
-        if group != last_group:
-            txt_lines.append(f"{group},#genre#")
-            last_group = group
-        txt_lines.append(f'{e["name"]},{e["url"]}')
-
-    with open("live.m3u", "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
-    with open("live.txt", "w", encoding="utf-8") as f:
-        f.write("\n".join(txt_lines) + "\n")
-
-    hd = sum(1 for e in channels if e["tier"] >= 3)
-    status = [
-        "# 订阅状态",
-        "",
-        f"- 更新时间：{now.strftime('%Y-%m-%d %H:%M')} (北京时间)",
-        f"- 源条目：{len(all_entries)}，去重后 {len(uniq)}，存活 {len(alive_entries)}",
-        f"- 最终频道：{len(channels)} 个，其中高清（720p+）{hd} 个",
-        f"- 本轮耗时：{time.time() - started:.0f} 秒",
-        "",
-        "## 来源",
-    ]
-    for src, n in source_stats.items():
-        status.append(f"- {src} -> {n}")
-    with open("STATUS.md", "w", encoding="utf-8") as f:
-        f.write("\n".join(status) + "\n")
-    print("[done]", json.dumps({"channels": len(channels), "hd": hd}))
-
-
-if __name__ == "__main__":
-    sys.exit(main())
+            ents=parse_m3u(fetch(src)); stats[src]=len(ents); entries+=ents; print(src,len(ents),flush=True)
+        except Exception as e: stats[src]=f"FAILED {e}"; print(src,"FAILED",e,flush=True)
+    try:
+        ents=[e for e in parse_m3u(fetch(SPORTS_SRC)) if "NBA" in e["name"].upper()]
+        stats[SPORTS_SRC+" (NBA only)"]=len(ents); entries+=ents
+    except Exception as e: stats[SPORTS_SRC]=f"FAILED {e}"
+    # 咖啡赛事动态源并入
+    kafei=[]
+    try:
+        for ln in fetch(KAFEI_TXT).splitlines():
+            if "," in ln and "http" in ln:
+                nm,url=ln.split(",",1); kafei.append({"name":nm.strip(),"url":url.strip(),"group":"赛事直播","logo":"","tvgid":""})
+        stats[KAFEI_TXT]=len(kafei)
+    except Exception as e: stats[KAFEI_TXT]=f"FAILED {e}"
+    seen=set(); uniq=[]
+    for e in entries:
+        if e["url"] in seen: continue
+        seen.add(e["url"]); e["cname"]=norm_name(e["name"]); e["group"]=group_of(e); uniq.append(e)
+    # 每台预检上限 10 条(按画质提示), 控制验活量
+    by={}
+    for e in uniq: by.setdefault(key_of(e["name"]),[]).append(e)
+    cand=[]
+    for k,v in by.items():
+        v.sort(key=lambda e:-hint(e)); cand+=v[:10]
+    print(f"entries {len(entries)} uniq {len(uniq)} candidates {len(cand)}",flush=True)
+    with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex: alive=list(ex.map(lambda e:check(e["url"]),cand))
+    alive_e=[e for e,ok in zip(cand,alive) if ok]
+    with cf.ThreadPoolExecutor(max_workers=WORKERS) as ex: probes=list(ex.map(lambda e:probe(e["url"]),alive_e))
+    for e,(h,bw) in zip(alive_e,probes):
+        e["height"]=h; e["bw"]=bw; e["tier"]=tier(h,hint(e))
+    by={}
+    for e in alive_e: by.setdefault(key_of(e["name"]),[]).append(e)
+    channels=[]
+    for k,v in by.items():
+        v.sort(key=lambda e:(-e["tier"],-e["height"],-e["bw"]))
+        channels.append(v[:MAX_PER_CHANNEL])
+    def crank(ch):
+        g=ch[0]["group"]
+        return (GROUP_ORDER.index(g) if g in GROUP_ORDER else 8, g, ch[0]["cname"])
+    channels.sort(key=crank)
+    now=datetime.now(timezone(timedelta(hours=8)))
+    m3u=[f'#EXTM3U x-tvg-url="" generated="{now.strftime("%Y-%m-%d %H:%M")} CST"']; txt=[]; last=None
+    total_src=0; hd=0; uhd=0
+    for ch in channels:
+        g=ch[0]["group"]; name=ch[0]["cname"]
+        if g!=last: txt.append(f"{g},#genre#"); last=g
+        txt.append(f"{name},"+"#".join(e["url"] for e in ch))
+        for idx,e in enumerate(ch):
+            total_src+=1
+            if e["tier"]>=4: uhd+=1
+            elif e["tier"]==3: hd+=1
+            attrs=[]
+            if e["tvgid"]: attrs.append(f'tvg-id="{e["tvgid"]}"')
+            if e["logo"]: attrs.append(f'tvg-logo="{e["logo"]}"')
+            attrs.append(f'group-title="{g}"')
+            label=name if idx==0 else f"{name} 线路{idx+1}"
+            m3u.append(f'#EXTINF:-1 {" ".join(attrs)},{label}'); m3u.append(e["url"])
+    if kafei:
+        txt.append("赛事直播,#genre#")
+        for e in kafei:
+            txt.append(f'{e["name"]},{e["url"]}')
+            m3u.append(f'#EXTINF:-1 group-title="赛事直播",{e["name"]}'); m3u.append(e["url"])
+    open("live.m3u","w",encoding="utf-8").write("\n".join(m3u)+"\n")
+    open("live.txt","w",encoding="utf-8").write("\n".join(txt)+"\n")
+    focus={}
+    for kw in ["CCTV1","CCTV5","山东体育","凤凰"]:
+        for ch in channels:
+            if kw in ch[0]["cname"]: focus[ch[0]["cname"]]=f"{len(ch)}源 最高{max(e['height'] for e in ch)}p tier{max(e['tier'] for e in ch)}"
+    status=["# 订阅状态","",f"- 更新时间：{now.strftime('%Y-%m-%d %H:%M')} (北京时间)",
+      f"- 频道：{len(channels)} 个，共 {total_src} 条源（每台最多 {MAX_PER_CHANNEL} 源可切换）",
+      f"- 超清(1080p+)源 {uhd} 条，高清(720p)源 {hd} 条",
+      f"- 咖啡赛事动态源 {len(kafei)} 路并入「赛事直播」分组",
+      f"- 本轮耗时：{time.time()-t0:.0f} 秒","","## 重点台",""]+[f"- {k}: {v}" for k,v in focus.items()]+["","## 来源"]+[f"- {s} -> {n}" for s,n in stats.items()]
+    open("STATUS.md","w",encoding="utf-8").write("\n".join(status)+"\n")
+    print(json.dumps({"channels":len(channels),"sources":total_src,"uhd":uhd,"hd":hd,"kafei":len(kafei),"focus":focus},ensure_ascii=False))
+if __name__=="__main__": sys.exit(main())
