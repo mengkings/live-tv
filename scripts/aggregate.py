@@ -61,16 +61,29 @@ def key_of(e):
     prefix="MIGU|" if is_migu(e) else ""
     return prefix+re.sub(r"\s+","",norm_name(e["name"])).upper()
 def group_of(e):
-    n,g=e["name"],e["group"]
-    if is_migu(e): return "咪咕体育"
-    if "NBA" in n.upper(): return "NBA"
+    # 统一中文分类, 上游英文/emoji/各省分组全部归并, 不再原样透传
+    n,g=e["name"],e["group"]; gl=g.lower()
+    if is_migu(e): return "体育"
     if norm_name(n).startswith("CCTV") or "央视" in g or "CGTN" in n.upper(): return "央视"
+    if "凤凰" in n or any(k in g for k in ["港澳台","香港","台湾","澳门","港·澳·台"]) or any(k in n for k in ["TVB","翡翠","明珠","华视","中视","台视","民视","东森","三立","纬来","八大"]): return "港澳台"
+    if g=="NBA" or "NBA" in n.upper() or any(k in n for k in ["体育","足球","篮球","赛事","五星体育","劲爆"]) or "sports" in gl or "体育" in g: return "体育"
+    if "卫视" in n or g=="卫视": return "卫视"
     if "山东" in n: return "山东"
-    if "凤凰" in n or any(k in g for k in ["港澳台","香港","台湾","澳门"]) or any(k in n for k in ["TVB","翡翠","明珠","华视","中视","台视","民视","东森","三立","纬来","八大"]): return "港澳台"
-    if "卫视" in n: return "卫视"
-    if any(k in n for k in ["体育","足球","篮球","赛事","五星体育","劲爆"]): return "体育"
-    return g or "其他"
-GROUP_ORDER=["央视","卫视","山东","体育","咪咕体育","NBA","赛事直播","港澳台","地方","其他"]
+    if any(k in g for k in ["电影","经典剧场"]) or gl=="movies" or any(k in n for k in ["电影","影院","剧场"]): return "电影"
+    if any(k in g for k in ["儿童","动画"]) or gl=="kids" or any(k in n for k in ["少儿","卡通","动画"]): return "少儿"
+    if "纪录" in g or "documentary" in gl or "纪录" in n: return "纪录"
+    if gl=="news" or "新闻" in n: return "新闻"
+    if "音乐" in g or gl=="music" or "音乐" in n: return "音乐"
+    if "春晚" in g or "春晚" in n: return "其他"
+    if "地方" in g or "频道" in g: return "地方"
+    if g and all(ord(c)<128 for c in g): return "国际"
+    return "其他"
+GROUP_ORDER=["央视","卫视","山东","体育","地方","电影","少儿","纪录","新闻","音乐","港澳台","国际","其他"]
+def display_name(e):
+    # 咪咕台名不带咪咕字样的加前缀, 方便在体育分类里找
+    n=e["cname"]
+    if is_migu(e) and "咪咕" not in n: return "咪咕·"+n
+    return n
 def hint(e):
     s=(e["name"]+" "+e["url"]).lower()
     if "2160" in s or "4k" in s: return 4
@@ -118,12 +131,15 @@ def main():
     try:
         for ln in fetch(KAFEI_TXT).splitlines():
             if "," in ln and "http" in ln:
-                nm,url=ln.split(",",1); kafei.append({"name":nm.strip(),"url":url.strip(),"group":"赛事直播","logo":"","tvgid":""})
+                nm,url=ln.split(",",1); nm=nm.strip()
+                if "咖啡" not in nm: nm="咖啡赛事·"+nm
+                kafei.append({"name":nm,"url":url.strip(),"group":"体育","logo":"","tvgid":"","cname":nm,"height":0,"bw":0,"tier":0})
         stats[KAFEI_TXT]=len(kafei)
     except Exception as e: stats[KAFEI_TXT]=f"FAILED {e}"
     seen=set(); uniq=[]
     for e in entries:
         if e["url"] in seen: continue
+        if "更新时间" in e["name"] or "更新时间" in e["group"]: continue
         seen.add(e["url"]); e["cname"]=norm_name(e["name"]); e["group"]=group_of(e); uniq.append(e)
     # 每台预检上限 10 条(按画质提示), 控制验活量
     by={}
@@ -141,7 +157,8 @@ def main():
     for e in alive_e: by.setdefault(key_of(e),[]).append(e)
     channels=[]
     for k,v in by.items():
-        v.sort(key=lambda e:(-e["tier"],-e["height"],-e["bw"]))
+        # https 源排前: iPhone 播不了 http 明文源, 先给能播的
+        v.sort(key=lambda e:(0 if e["url"].startswith("https://") else 1,-e["tier"],-e["height"],-e["bw"]))
         channels.append(v[:MAX_PER_CHANNEL])
     # 重点台保底: 验活全灭也保留上游源(标注未验活), 避免山东体育/咪咕整台消失; 盒子端可切换试播
     FOCUS_KEEP=["山东体育","咪咕直播","晴彩篮球","睛彩篮球","晴彩竞技","睛彩竞技","凤凰香港","凤凰资讯"]
@@ -157,15 +174,19 @@ def main():
             pool.sort(key=lambda e:-hint(e))
             for e in pool[:3]: e.update(height=0,bw=0,tier=0,unverified=True)
             channels.append(pool[:3]); kept.append(fname)
+    # 咖啡赛事并入体育分类, 与普通台一起排序输出
+    for e in kafei: channels.append([e])
     def crank(ch):
-        g=ch[0]["group"]
-        return (GROUP_ORDER.index(g) if g in GROUP_ORDER else 8, g, ch[0]["cname"])
+        g=ch[0]["group"]; name=ch[0]["cname"]
+        m=re.match(r"CCTV(\d+)(\+?)",name)
+        num=int(m.group(1)) if m else 999
+        return (GROUP_ORDER.index(g) if g in GROUP_ORDER else len(GROUP_ORDER), num, name)
     channels.sort(key=crank)
     now=datetime.now(timezone(timedelta(hours=8)))
     m3u=[f'#EXTM3U x-tvg-url="" generated="{now.strftime("%Y-%m-%d %H:%M")} CST"']; txt=[]; last=None
     total_src=0; hd=0; uhd=0
     for ch in channels:
-        g=ch[0]["group"]; name=ch[0]["cname"]
+        g=ch[0]["group"]; name=display_name(ch[0])
         if g!=last: txt.append(f"{g},#genre#"); last=g
         txt.append(f"{name},"+"#".join(e["url"] for e in ch))
         for idx,e in enumerate(ch):
@@ -178,11 +199,6 @@ def main():
             attrs.append(f'group-title="{g}"')
             label=name if idx==0 else f"{name} 线路{idx+1}"
             m3u.append(f'#EXTINF:-1 {" ".join(attrs)},{label}'); m3u.append(e["url"])
-    if kafei:
-        txt.append("赛事直播,#genre#")
-        for e in kafei:
-            txt.append(f'{e["name"]},{e["url"]}')
-            m3u.append(f'#EXTINF:-1 group-title="赛事直播",{e["name"]}'); m3u.append(e["url"])
     open("live.m3u","w",encoding="utf-8").write("\n".join(m3u)+"\n")
     open("live.txt","w",encoding="utf-8").write("\n".join(txt)+"\n")
     focus={}
@@ -192,13 +208,13 @@ def main():
             ch=hit[0]; tag="（未验活保底）" if any(e.get("unverified") for e in ch) else ""
             focus[kw]=f"{len(ch)}源 最高{max(e['height'] for e in ch)}p tier{max(e['tier'] for e in ch)}{tag}"
         else: focus[kw]="无活源（上游无条目或全灭，靠赛事动态源兜底）"
-    migu_ch=[ch for ch in channels if ch[0]["group"]=="咪咕体育"]
-    focus["咪咕体育分组"]=f"{len(migu_ch)}台 {sum(len(ch) for ch in migu_ch)}源"+("（含未验活保底）" if any(e.get("unverified") for ch in migu_ch for e in ch) else "")
-    focus["NBA分组"]=f"{sum(1 for ch in channels if ch[0]['group']=='NBA')}台（固定源少，赛事靠咖啡动态源兜底）"
+    migu_ch=[ch for ch in channels if is_migu(ch[0])]
+    focus["咪咕体育"]=f"{len(migu_ch)}台 {sum(len(ch) for ch in migu_ch)}源（体育分类内，台名带咪咕前缀）"+("（含未验活保底）" if any(e.get("unverified") for ch in migu_ch for e in ch) else "")
+    focus["NBA"]=f"{sum(1 for ch in channels if 'NBA' in ch[0]['cname'].upper())}台（体育分类内，固定源少，赛事靠咖啡动态源兜底）"
     status=["# 订阅状态","",f"- 更新时间：{now.strftime('%Y-%m-%d %H:%M')} (北京时间)",
       f"- 频道：{len(channels)} 个，共 {total_src} 条源（每台最多 {MAX_PER_CHANNEL} 源可切换）",
       f"- 超清(1080p+)源 {uhd} 条，高清(720p)源 {hd} 条",
-      f"- 咖啡赛事动态源 {len(kafei)} 路并入「赛事直播」分组",
+      f"- 咖啡赛事动态源 {len(kafei)} 路并入「体育」分组（台名带咖啡赛事前缀）",
       f"- 本轮耗时：{time.time()-t0:.0f} 秒","","## 重点台",""]+[f"- {k}: {v}" for k,v in focus.items()]+["","## 来源"]+[f"- {s} -> {n}" for s,n in stats.items()]
     open("STATUS.md","w",encoding="utf-8").write("\n".join(status)+"\n")
     print(json.dumps({"channels":len(channels),"sources":total_src,"uhd":uhd,"hd":hd,"kafei":len(kafei),"focus":focus},ensure_ascii=False))
