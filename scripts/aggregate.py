@@ -39,16 +39,30 @@ def parse_m3u(text):
         i+=1
     return out
 NOISE=re.compile(r"[\[\(（【].*?[\]\)）】]|高清|标清|超清|蓝光|综合|财经|综艺|中文国际|体育赛事|电影|国防军事|电视剧|纪录|科教|戏曲|社会与法|新闻|少儿|音乐|农业农村|\bFHD\b|\bHD\b|\bSD\b|1080p|720p|2160p|4k|「.*?」|[-_\s]+$",re.I)
+ALIASES=[
+ (re.compile(r"山东(电视台)?体育(休闲|频道|台)?"),"山东体育"),
+ (re.compile(r"山东体育休闲"),"山东体育"),
+ (re.compile(r"凤凰(卫视)?香港(台|频道)?"),"凤凰香港"),
+ (re.compile(r"凤凰(卫视)?资讯(台|频道)?"),"凤凰资讯"),
+]
 def norm_name(name):
     n=name.strip()
     m=re.match(r"(?i)CCTV[-\s]?(\d{1,2})\+?",n)
     if m: return "CCTV"+m.group(1)+("+" if "+" in n[:8] else "")
     if re.match(r"(?i)CCTV[-\s]?5\+",n): return "CCTV5+"
-    return NOISE.sub("",n).strip() or n
-def key_of(name): return re.sub(r"\s+","",norm_name(name)).upper()
+    base=NOISE.sub("",n).strip() or n
+    for pat,canon in ALIASES:
+        if pat.search(base): return canon
+    return base
+def is_migu(e):
+    return "咪咕" in e["name"] or "咪咕" in e["group"] or e.get("src","").endswith("Migu.m3u")
+def key_of(e):
+    # 咪咕源单独成台, 不与同名普通源合并丢分组
+    prefix="MIGU|" if is_migu(e) else ""
+    return prefix+re.sub(r"\s+","",norm_name(e["name"])).upper()
 def group_of(e):
     n,g=e["name"],e["group"]
-    if "咪咕" in n or "咪咕" in g: return "咪咕体育"
+    if is_migu(e): return "咪咕体育"
     if "NBA" in n.upper(): return "NBA"
     if norm_name(n).startswith("CCTV") or "央视" in g or "CGTN" in n.upper(): return "央视"
     if "山东" in n: return "山东"
@@ -65,11 +79,14 @@ def hint(e):
     if any(x in s for x in ["576","480","360"]): return 1
     return 0
 def check(url):
-    try:
-        req=urllib.request.Request(url,headers={**UA,"Range":"bytes=0-2047"})
-        with urllib.request.urlopen(req,timeout=6) as r:
-            return r.status in (200,206) and len(r.read(2048))>0
-    except Exception: return False
+    for headers in ({**UA,"Range":"bytes=0-2047"},
+                    {"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}):
+        try:
+            req=urllib.request.Request(url,headers=headers)
+            with urllib.request.urlopen(req,timeout=6) as r:
+                if r.status in (200,206) and len(r.read(2048))>0: return True
+        except Exception: pass
+    return False
 RES=re.compile(r"RESOLUTION=(\d+)x(\d+)"); BW=re.compile(r"BANDWIDTH=(\d+)")
 def probe(url):
     if ".m3u8" not in url: return (0,0)
@@ -90,10 +107,10 @@ def main():
     t0=time.time(); entries=[]; stats={}
     for src in SOURCES:
         try:
-            ents=parse_m3u(fetch(src)); stats[src]=len(ents); entries+=ents; print(src,len(ents),flush=True)
+            ents=parse_m3u(fetch(src)); [e.update(src=src) for e in ents]; stats[src]=len(ents); entries+=ents; print(src,len(ents),flush=True)
         except Exception as e: stats[src]=f"FAILED {e}"; print(src,"FAILED",e,flush=True)
     try:
-        ents=[e for e in parse_m3u(fetch(SPORTS_SRC)) if "NBA" in e["name"].upper()]
+        ents=[e for e in parse_m3u(fetch(SPORTS_SRC)) if "NBA" in e["name"].upper()]; [e.update(src=SPORTS_SRC) for e in ents]
         stats[SPORTS_SRC+" (NBA only)"]=len(ents); entries+=ents
     except Exception as e: stats[SPORTS_SRC]=f"FAILED {e}"
     # 咖啡赛事动态源并入
@@ -110,7 +127,7 @@ def main():
         seen.add(e["url"]); e["cname"]=norm_name(e["name"]); e["group"]=group_of(e); uniq.append(e)
     # 每台预检上限 10 条(按画质提示), 控制验活量
     by={}
-    for e in uniq: by.setdefault(key_of(e["name"]),[]).append(e)
+    for e in uniq: by.setdefault(key_of(e),[]).append(e)
     cand=[]
     for k,v in by.items():
         v.sort(key=lambda e:-hint(e)); cand+=v[:10]
@@ -121,11 +138,25 @@ def main():
     for e,(h,bw) in zip(alive_e,probes):
         e["height"]=h; e["bw"]=bw; e["tier"]=tier(h,hint(e))
     by={}
-    for e in alive_e: by.setdefault(key_of(e["name"]),[]).append(e)
+    for e in alive_e: by.setdefault(key_of(e),[]).append(e)
     channels=[]
     for k,v in by.items():
         v.sort(key=lambda e:(-e["tier"],-e["height"],-e["bw"]))
         channels.append(v[:MAX_PER_CHANNEL])
+    # 重点台保底: 验活全灭也保留上游源(标注未验活), 避免山东体育/咪咕整台消失; 盒子端可切换试播
+    FOCUS_KEEP=["山东体育","咪咕直播","晴彩篮球","睛彩篮球","晴彩竞技","睛彩竞技","凤凰香港","凤凰资讯"]
+    present={ch[0]["cname"] for ch in channels}; kept=[]
+    cand_by={}
+    for e in cand: cand_by.setdefault(e["cname"],[]).append(e)
+    for fname in FOCUS_KEEP:
+        if fname in present: continue
+        pool=[e for e in cand_by.get(fname,[]) if e not in alive_e]
+        if not pool:  # 咪咕直播带编号变体
+            pool=[e for cn,v in cand_by.items() if cn.startswith(fname) for e in v if e not in alive_e]
+        if pool:
+            pool.sort(key=lambda e:-hint(e))
+            for e in pool[:3]: e.update(height=0,bw=0,tier=0,unverified=True)
+            channels.append(pool[:3]); kept.append(fname)
     def crank(ch):
         g=ch[0]["group"]
         return (GROUP_ORDER.index(g) if g in GROUP_ORDER else 8, g, ch[0]["cname"])
@@ -155,9 +186,15 @@ def main():
     open("live.m3u","w",encoding="utf-8").write("\n".join(m3u)+"\n")
     open("live.txt","w",encoding="utf-8").write("\n".join(txt)+"\n")
     focus={}
-    for kw in ["CCTV1","CCTV5","山东体育","凤凰"]:
-        for ch in channels:
-            if kw in ch[0]["cname"]: focus[ch[0]["cname"]]=f"{len(ch)}源 最高{max(e['height'] for e in ch)}p tier{max(e['tier'] for e in ch)}"
+    for kw in ["CCTV1","CCTV5","山东体育","凤凰香港","凤凰资讯"]:
+        hit=[ch for ch in channels if ch[0]["cname"]==kw]
+        if hit:
+            ch=hit[0]; tag="（未验活保底）" if any(e.get("unverified") for e in ch) else ""
+            focus[kw]=f"{len(ch)}源 最高{max(e['height'] for e in ch)}p tier{max(e['tier'] for e in ch)}{tag}"
+        else: focus[kw]="无活源（上游无条目或全灭，靠赛事动态源兜底）"
+    migu_ch=[ch for ch in channels if ch[0]["group"]=="咪咕体育"]
+    focus["咪咕体育分组"]=f"{len(migu_ch)}台 {sum(len(ch) for ch in migu_ch)}源"+("（含未验活保底）" if any(e.get("unverified") for ch in migu_ch for e in ch) else "")
+    focus["NBA分组"]=f"{sum(1 for ch in channels if ch[0]['group']=='NBA')}台（固定源少，赛事靠咖啡动态源兜底）"
     status=["# 订阅状态","",f"- 更新时间：{now.strftime('%Y-%m-%d %H:%M')} (北京时间)",
       f"- 频道：{len(channels)} 个，共 {total_src} 条源（每台最多 {MAX_PER_CHANNEL} 源可切换）",
       f"- 超清(1080p+)源 {uhd} 条，高清(720p)源 {hd} 条",
