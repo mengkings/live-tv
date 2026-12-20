@@ -1,10 +1,10 @@
 # 订阅状态
 
-- 更新时间：2026-12-20 20:12 (北京时间)
-- 频道：504 个，共 846 条源（每台最多 5 源可切换）
-- 超清(1080p+)源 41 条，高清(720p)源 70 条
-- 咖啡赛事动态源 25 路并入「体育」分组（台名带咖啡赛事前缀）
-- 本轮耗时：232 秒
+- 更新时间：2026-12-21 01:22 (北京时间)
+- 频道：567 个，共 911 条源（每台最多 5 源可切换）
+- 超清(1080p+)源 42 条，高清(720p)源 70 条
+- 咖啡赛事动态源 84 路并入「体育」分组（台名带咖啡赛事前缀）
+- 本轮耗时：216 秒
 
 ## 重点台
 
@@ -27,4 +27,4 @@
 - https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u -> 0
 - https://cdn.jsdelivr.net/gh/yang-789/m3u@main/Migu.m3u -> 88
 - https://iptv-org.github.io/iptv/categories/sports.m3u (NBA only) -> 2
-- https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt -> 25
+- https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt -> 84

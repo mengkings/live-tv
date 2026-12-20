@@ -4,7 +4,7 @@ CCTV2,http://204.12.221.218:8181/3m1080p/cctv2.m3u8#http://74.91.26.218:82/live/
 CCTV3,http://74.91.26.218:82/live/cctv3hd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd#http://107.150.60.122/live/cctv3hd.m3u8#http://69.30.245.50/live/cctv3.m3u8
 CCTV4,http://198.204.240.250:82/live/cctv4k.m3u8#http://38.75.136.137:98/gslb/dsdqpub/cctv4k.m3u8?auth=testpub#http://173.208.212.130:8181/1080p/cctv4.m3u8#http://74.91.26.218:82/live/cctv4hd.m3u8#http://107.150.60.122/live/cctv4hd.m3u8
 CCTV5,http://107.150.60.122/live/cctv5hd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub
-CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p#http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009#http://120.76.248.139/live/bfgd/4200000246.m3u8
+CCTV5+,https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p#http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009#http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0#http://120.76.248.139/live/bfgd/4200000246.m3u8
 CCTV6,http://69.30.245.50/live/cctv6.m3u8#http://74.91.26.218:82/live/cctv6hd.m3u8#http://198.204.228.26/live/cctv6hd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd#http://198.204.240.250:82/live/cctv6.m3u8
 CCTV7,http://74.91.26.218:82/live/cctv7hd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd#http://107.150.60.122/live/cctv7hd.m3u8#http://69.30.245.50/live/cctv7.m3u8
 CCTV8,http://192.151.150.154/live/cctv8k.m3u8#http://74.91.26.218:82/live/cctv8hd.m3u8#http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0#http://69.30.245.50/live/cctv8.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k
@@ -12,7 +12,7 @@ CCTV9,https://xykt-fix.github.io/Y77.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3
 CCTV10,http://204.12.221.218:8181/3m1080p/cctv10.m3u8#http://74.91.26.218:82/live/cctv10hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv10hd.m3u8?auth=test20251009#http://69.30.245.50/live/cctv10.m3u8
 CCTV11,http://204.12.221.218:8181/3m1080p/cctv11.m3u8#http://74.91.26.218:82/live/cctv11hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009#http://198.204.228.26/live/cctv11hd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/cctv11hd.m3u8?auth=testpub
 CCTV12,http://74.91.26.218:82/live/cctv12hd.m3u8#http://107.150.60.122/live/cctv12hd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub#http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009
-CCTV13,http://go.bkpcp.top/mg/cctv13#http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8#http://74.91.26.218:82/live/cctv13hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
+CCTV13,http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8#http://74.91.26.218:82/live/cctv13hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd#http://120.76.248.139/live/bfgd/4200000067.m3u8
 CCTV14,http://74.91.26.218:82/live/cctv14hd.m3u8#http://204.12.221.218:8181/3m1080p/cctv14.m3u8#http://198.204.228.26/live/cctv14hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
 CCTV15,http://204.12.221.218:8181/3m1080p/cctv15.m3u8#http://74.91.26.218:82/live/cctv15hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd#http://198.204.228.26/live/cctv15hd.m3u8
 CCTV16,http://74.91.26.218:82/live/cctv16hd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009#http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub#http://gmxw.7766.org:808/hls/169/index.m3u8
@@ -57,14 +57,14 @@ CGTN阿语,https://0472.org/hls/cgtna.m3u8
 东方卫视,https://bp-resource-dfl.bestv.cn/148/3/video.m3u8#http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009#http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd#http://107.150.60.122/live/dfwshd.m3u8
 云南卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd#http://192.151.150.154/live/ynwshd.m3u8#http://107.150.60.122/live/ynwshd.m3u8#http://120.76.248.139/live/bfgd/4200000482.m3u8
 内蒙古卫视,https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#https://live.264788.xyz/channel/neimengguweishi?streamid=3e7340acf8869ac1c7dad1bb836dcd35&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws#http://107.150.60.122/live/nmgws.m3u8#http://play1-qk.nmtv.cn/live/1769652018126032.m3u8
-北京卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd#http://107.150.60.122/live/bjwshd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009#http://120.76.248.139/live/bfgd/4200000083.m3u8
+北京卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd#http://107.150.60.122/live/bjwshd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009#http://104.152.209.49:8181/720p/bjws.m3u8#http://120.76.248.139/live/bfgd/4200000083.m3u8
 厦门卫视,http://192.151.150.154/live/xmws.m3u8#http://107.150.60.122/live/xmws.m3u8#http://198.204.228.26/live/xmws.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws
 吉林卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd#http://107.150.60.122/live/jlwshd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub#http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 四川卫视,https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#https://live.264788.xyz/channel/sichuanweishi4k?streamid=401bf692a1a8b91298f26077d53316d6&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=scwshd#http://38.75.136.137:98/gslb/dsdqpub/scwshd.m3u8?auth=testpub#http://107.150.60.122/live/scwshd.m3u8
 大湾区卫视,http://198.204.228.26/live/nfws.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws#http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub#http://107.150.60.122/live/nfws.m3u8
 天津卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd#http://107.150.60.122/live/tjwshd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
 宁夏卫视,https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#https://live.264788.xyz/channel/ningxiaweishi?streamid=e1236348f815c36a0429357e5b5c5f10&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://107.150.60.122/live/nxws.m3u8#http://198.204.228.26/live/nxws.m3u8
-安徽卫视,http://204.12.221.218:8181/3m1080p/ahws.m3u8#http://107.150.60.122/live/ahwshd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd#http://198.204.228.26/live/ahwshd.m3u8
+安徽卫视,http://204.12.221.218:8181/3m1080p/ahws.m3u8#http://107.150.60.122/live/ahwshd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ahwshd#http://104.152.209.49:8181/720p/ahws.m3u8#http://198.204.228.26/live/ahwshd.m3u8
 山东卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd#http://107.150.60.122/live/sdwshd.m3u8#http://198.204.228.26/live/sdwshd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/sdwshd.m3u8?auth=testpub#http://120.76.248.139/live/bfgd/4200000099.m3u8
 山西卫视,https://live.264788.xyz/channel/shanxiweishi?streamid=eeb7d60ca6e0db131ea7a092a3cd28d2&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#https://live.264788.xyz/channel/shanxiweishi?streamid=69e002ac7467d661ff7ad0671ed43f16&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://204.12.221.218:8181/3m1080p/sxws.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd#http://107.150.60.122/live/sxwshd.m3u8
 广东卫视,https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd#http://107.150.60.122/live/gdwshd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub#http://120.76.248.139/live/bfgd/4200000092.m3u8
@@ -74,7 +74,7 @@ CGTN阿语,https://0472.org/hls/cgtna.m3u8
 江苏卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jswshd#http://107.150.60.122/live/jswshd.m3u8#http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009#http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub
 江西卫视,https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jxwshd#http://107.150.60.122/live/jxwshd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub#http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd#http://38.75.136.137:98/gslb/dsdqpub/hewshd.m3u8?auth=testpub#http://120.76.248.139/live/bfgd/4200000108.m3u8
-河南卫视,http://107.150.60.122/live/hawshd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd#http://173.208.212.130:8181/720p/haws.m3u8#http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
+河南卫视,http://107.150.60.122/live/hawshd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hawshd#http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub
 浙江卫视,https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8#http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=zjwshd#http://107.150.60.122/live/zjwshd.m3u8#http://38.75.136.137:98/gslb/dsdqpub/zjwshd.m3u8?auth=testpub
 海南卫视,http://120.76.248.139/live/bfgd/4200000473.m3u8
 深圳卫视,http://107.150.60.122/live/szwshd.m3u8#http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd#http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub#http://120.76.248.139/live/bfgd/4200000100.m3u8
@@ -92,36 +92,95 @@ CGTN阿语,https://0472.org/hls/cgtna.m3u8
 体育,#genre#
 NBA AntenaPlay,https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8
 NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8
-咖啡赛事·印尼甲 巴杨卡拉泗水联 vs 婆罗洲FC [原声5·直播中],https://pul-tenm.gkykp.com/live/sd-1-4614469.m3u8?txSecret=a56e0200492e52d059a66915620ed5e8&txTime=6B28E479
-咖啡赛事·印尼甲 巴杨卡拉泗水联 vs 婆罗洲FC [直播4·直播中],https://hello.ooo0ooo.top/live/4614469.m3u8
-咖啡赛事·印尼甲 阿雷马 vs 万隆 [原声8·直播中],https://pul-tenm.gkykp.com/live/sd-1-4614470.m3u8?txSecret=cad38be6a8bafb8ee30ea053c2e1f5ee&txTime=6B28E479
-咖啡赛事·印尼甲 阿雷马 vs 万隆 [直播5·直播中],https://hello.ooo0ooo.top/live/4614470.m3u8
-咖啡赛事·日篮B2 名古屋战鹰 vs 青森热力 [原声4·直播中],https://pul-tenm.gkykp.com/live/sd-2-3934066.m3u8?txSecret=b89b644be81bb12fcfb5587e2c3425b9&txTime=6B28E478
-咖啡赛事·日篮B2 名古屋战鹰 vs 青森热力 [直播37·直播中],https://hello.ooo0ooo.top/live/3934066.m3u8
-咖啡赛事·日篮B2 奈良雄心 vs 德岛甘巴罗斯 [原声2·直播中],https://pul-tenm.gkykp.com/live/sd-2-3935437.m3u8?txSecret=6a79ec0456dfb432ab21312bdb1750cd&txTime=6B28E479
-咖啡赛事·日篮B2 奈良雄心 vs 德岛甘巴罗斯 [高清43·直播中],https://hello.ooo0ooo.top/play/3935437.m3u8
-咖啡赛事·澳超 阿德莱德联 vs 纽卡斯尔喷气机 [原声1·直播中],https://pul-tenm.gkykp.com/live/sd-1-4590448.m3u8?txSecret=f12890af27f9a48a3a81e2cf05a845c9&txTime=6B28E479
-咖啡赛事·澳超 阿德莱德联 vs 纽卡斯尔喷气机 [直播2·直播中],https://hello.ooo0ooo.top/live/4590448.m3u8
-咖啡赛事·澳超 阿德莱德联 vs 纽卡斯尔喷气机 [高清2·直播中],https://hello.ooo0ooo.top/play/4590448.m3u8
-咖啡赛事·韩女甲 友利银行女篮 vs 龙仁三星女篮 [原声15·直播中],https://pul-tenm.gkykp.com/live/sd-2-3946089.m3u8?txSecret=fd4003851b851c2cbb9086ffb9a80e37&txTime=6B28E478
-咖啡赛事·韩女甲 友利银行女篮 vs 龙仁三星女篮 [直播40·直播中],https://hello.ooo0ooo.top/live/3946089.m3u8
-咖啡赛事·韩女甲 友利银行女篮 vs 龙仁三星女篮 [高清40·直播中],https://hello.ooo0ooo.top/play/3946089.m3u8
-咖啡赛事·韩篮甲 首尔三星雷电 vs 水原KT音速弹 [原声12·直播中],https://pul-tenm.gkykp.com/live/sd-2-3933907.m3u8?txSecret=797cfa0699f2689528d503fd80b9f164&txTime=6B28E479
-咖啡赛事·韩篮甲 首尔三星雷电 vs 水原KT音速弹 [直播42·直播中],https://hello.ooo0ooo.top/live/3933907.m3u8
-咖啡赛事·韩篮甲 首尔三星雷电 vs 水原KT音速弹 [高清42·直播中],https://hello.ooo0ooo.top/play/3933907.m3u8
-咖啡赛事·韩篮甲 高阳索诺天枪 vs 首尔SK骑士 [原声7·直播中],https://pul-tenm.gkykp.com/live/sd-2-3933459.m3u8?txSecret=dcc123ecd5a7e87b45b764cff7608bf8&txTime=6B28E479
-咖啡赛事·韩篮甲 高阳索诺天枪 vs 首尔SK骑士 [直播41·直播中],https://hello.ooo0ooo.top/live/3933459.m3u8
-咖啡赛事·韩篮甲 高阳索诺天枪 vs 首尔SK骑士 [高清41·直播中],https://hello.ooo0ooo.top/play/3933459.m3u8
-咖啡赛事·香港超 标准流浪 vs 大埔 [原声6·直播中],https://pul-tenm.gkykp.com/live/sd-1-4602406.m3u8?txSecret=b2f48c25194c4148194678ecbd4431f6&txTime=6B28E478
-咖啡赛事·香港超 标准流浪 vs 大埔 [直播7·直播中],https://hello.ooo0ooo.top/live/4602406.m3u8
-咖啡赛事·香港超 标准流浪 vs 大埔 [高清7·直播中],https://hello.ooo0ooo.top/play/4602406.m3u8
-咖啡赛事·香港超 港会 vs 杰志 [原声3·直播中],https://pul-tenm.gkykp.com/live/sd-1-4602416.m3u8?txSecret=8f741400b8186857fc2a1a2174ed463c&txTime=6B28E479
-咖啡赛事·香港超 港会 vs 杰志 [直播3·直播中],https://hello.ooo0ooo.top/live/4602416.m3u8
+咖啡赛事·VTB 萨拉托夫汽车 vs 库班火车头 [原声53·直播中],https://pul-tenm.gkykp.com/live/sd-2-3936415.m3u8?txSecret=26054c967f9c9880088671ffd2f7ec49&txTime=6B293F69
+咖啡赛事·VTB 萨拉托夫汽车 vs 库班火车头 [直播61·直播中],https://hello.ooo0ooo.top/live/3936415.m3u8
+咖啡赛事·VTB 萨拉托夫汽车 vs 库班火车头 [高清61·直播中],https://hello.ooo0ooo.top/play/3936415.m3u8
+咖啡赛事·克亚甲 萨格勒布迪纳摩 vs 哈伊杜克 [原声52·直播中],https://pul-tenm.gkykp.com/live/sd-1-4552995.m3u8?txSecret=f710723d5fd0766e7ee4abd549425e4e&txTime=6B293F69
+咖啡赛事·克亚甲 萨格勒布迪纳摩 vs 哈伊杜克 [直播30·直播中],https://hello.ooo0ooo.top/live/4552995.m3u8
+咖啡赛事·印度超 奥里萨 vs 喀拉拉爆破手 [原声50·直播中],https://pul-tenm.gkykp.com/live/sd-1-4655897.m3u8?txSecret=346fbce3b9d3495b0a3f6950585c91dd&txTime=6B293F69
+咖啡赛事·印度超 奥里萨 vs 喀拉拉爆破手 [直播33·直播中],https://hello.ooo0ooo.top/live/4655897.m3u8
+咖啡赛事·土篮超 安纳托利亚艾菲斯 vs 巴赫斯塞希尔科勒吉 [原声31·直播中],https://pul-tenm.gkykp.com/live/sd-2-3929975.m3u8?txSecret=219b2671d2256b5c401249f9365f8a35&txTime=6B293F69
+咖啡赛事·土篮超 安纳托利亚艾菲斯 vs 巴赫斯塞希尔科勒吉 [直播45·直播中],https://hello.ooo0ooo.top/live/3929975.m3u8
+咖啡赛事·巴西甲 弗兰萨 vs 福塔雷萨 [直播67·直播中],https://hello.ooo0ooo.top/live/3939741.m3u8
+咖啡赛事·德甲 弗赖堡 vs 斯图加特 [原声5·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4566294.m3u8?txSecret=eb31597863ee7b3e0f750f675b709e88&txTime=6B293F69
+咖啡赛事·德甲 弗赖堡 vs 斯图加特 [直播2·直播中],https://hello.ooo0ooo.top/live/4566294.m3u8
+咖啡赛事·德甲 弗赖堡 vs 斯图加特 [高清2·直播中],https://hello.ooo0ooo.top/play/4566294.m3u8
+咖啡赛事·德篮甲 特力康 vs 法兰克福 [原声55·直播中],https://pul-tenm.gkykp.com/live/sd-2-3936376.m3u8?txSecret=689f06e4a042bd65641a599b7453dfb2&txTime=6B293F69
+咖啡赛事·德篮甲 特力康 vs 法兰克福 [直播64·直播中],https://hello.ooo0ooo.top/live/3936376.m3u8
+咖啡赛事·德篮甲 特力康 vs 法兰克福 [高清64·直播中],https://hello.ooo0ooo.top/play/3936376.m3u8
+咖啡赛事·德篮甲 特里尔 vs 罗斯托克 [原声56·直播中],https://pul-tenm.gkykp.com/live/sd-2-3936444.m3u8?txSecret=48d0be7d9d926ec825c599650ac1edd1&txTime=6B293F69
+咖啡赛事·德篮甲 特里尔 vs 罗斯托克 [直播65·直播中],https://hello.ooo0ooo.top/live/3936444.m3u8
+咖啡赛事·德篮甲 特里尔 vs 罗斯托克 [高清65·直播中],https://hello.ooo0ooo.top/play/3936444.m3u8
+咖啡赛事·德篮甲 耶拿 vs 拜仁慕尼黑 [直播66·直播中],https://hello.ooo0ooo.top/live/3936455.m3u8
+咖啡赛事·德篮甲 耶拿 vs 拜仁慕尼黑 [高清66·直播中],https://hello.ooo0ooo.top/play/3936455.m3u8
+咖啡赛事·意乙 卡坦扎罗 vs 阿雷佐 [原声51·直播中],https://pul-tenm.gkykp.com/live/sd-1-4594765.m3u8?txSecret=c37ae9f985c993d9c9c5062a7e7a45c0&txTime=6B293F69
+咖啡赛事·意乙 卡坦扎罗 vs 阿雷佐 [直播32·直播中],https://hello.ooo0ooo.top/live/4594765.m3u8
+咖啡赛事·意乙 卡坦扎罗 vs 阿雷佐 [高清32·直播中],https://hello.ooo0ooo.top/play/4594765.m3u8
+咖啡赛事·意甲 威尼斯 vs 蒙扎 [原声19·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4549210.m3u8?txSecret=4f96a876347a7a9bdb9d0e998a6285e1&txTime=6B293F69
+咖啡赛事·意甲 威尼斯 vs 蒙扎 [直播38·直播中],https://hello.ooo0ooo.top/live/4549210.m3u8
+咖啡赛事·意甲 威尼斯 vs 蒙扎 [高清38·直播中],https://hello.ooo0ooo.top/play/4549210.m3u8
+咖啡赛事·意甲 都灵 vs 卡利亚里 [原声20·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4549232.m3u8?txSecret=14608f77916eda7115461e806fa7e91a&txTime=6B293F69
+咖啡赛事·意甲 都灵 vs 卡利亚里 [直播37·直播中],https://hello.ooo0ooo.top/live/4549232.m3u8
+咖啡赛事·意甲 都灵 vs 卡利亚里 [高清37·直播中],https://hello.ooo0ooo.top/play/4549232.m3u8
+咖啡赛事·意青联甲 科莫U20 vs 蒙扎U20 [直播72·直播中],https://hello.ooo0ooo.top/live/4570792.m3u8
+咖啡赛事·比乙 哈瑟尔特 vs SC洛克伦 [原声33·直播中],https://pul-tenm.gkykp.com/live/sd-1-4561183.m3u8?txSecret=661a6c7536e7da440c14ba67217cc612&txTime=6B293F69
+咖啡赛事·比乙 哈瑟尔特 vs SC洛克伦 [高清62·直播中],https://hello.ooo0ooo.top/play/4561183.m3u8
+咖啡赛事·法国杯 卡斯塔内 vs 马赛 [原声3·直播中],https://pul-tenm.gkykp.com/live/sd-1-4675556.m3u8?txSecret=0efb2886017d6db2d9893319945b2f6d&txTime=6B293F69
+咖啡赛事·法国杯 卡斯塔内 vs 马赛 [直播76·直播中],https://hello.ooo0ooo.top/live/4675556.m3u8
+咖啡赛事·法国杯 巴黎FC vs 索肖 [原声1·直播中],https://pul-tenm.gkykp.com/live/sd-1-4675554.m3u8?txSecret=e769ea4a579bb7a1c77823374621044a&txTime=6B293F69
+咖啡赛事·法国杯 巴黎FC vs 索肖 [直播59·直播中],https://hello.ooo0ooo.top/live/4675554.m3u8
+咖啡赛事·法国杯 巴黎FC vs 索肖 [高清59·直播中],https://hello.ooo0ooo.top/play/4675554.m3u8
+咖啡赛事·法国杯 瓦朗谢讷 vs 里尔 [原声23·直播中],https://pul-tenm.gkykp.com/live/sd-1-4675557.m3u8?txSecret=b2e36e8f2231cacde6aa8bfa12ee0f47&txTime=6B293F69
+咖啡赛事·法国杯 瓦朗谢讷 vs 里尔 [高清69·直播中],https://hello.ooo0ooo.top/play/4675557.m3u8
+咖啡赛事·法国杯 萨布莱 vs 雷恩 [原声2·直播中],https://pul-tenm.gkykp.com/live/sd-1-4675555.m3u8?txSecret=77876bec2f2efdcd8d72ac1ea67242f2&txTime=6B293F69
+咖啡赛事·法国杯 萨布莱 vs 雷恩 [直播75·直播中],https://hello.ooo0ooo.top/live/4675555.m3u8
+咖啡赛事·法国杯 里昂 vs 南锡 [原声15·直播中],https://pul-tenm.gkykp.com/live/sd-1-4675553.m3u8?txSecret=79664a71a4fa5d048590526edca08923&txTime=6B293F69
+咖啡赛事·法国杯 里昂 vs 南锡 [高清60·直播中],https://hello.ooo0ooo.top/play/4675553.m3u8
+咖啡赛事·法篮甲 勒芒 vs 利摩日 [原声32·直播中],https://pul-tenm.gkykp.com/live/sd-2-3941674.m3u8?txSecret=922c93aae636fb2836469a768d7b0ef4&txTime=6B293F69
+咖啡赛事·法篮甲 勒芒 vs 利摩日 [直播46·直播中],https://hello.ooo0ooo.top/live/3941674.m3u8
+咖啡赛事·苏超 流浪者 vs 哈茨 [原声25·直播中],https://pul-tenm.gkykp.com/live/sd-1-4557666.m3u8?txSecret=68366cf75e7937edab323a0dbc8c64a5&txTime=6B293F69
+咖啡赛事·苏超 流浪者 vs 哈茨 [直播6·直播中],https://hello.ooo0ooo.top/live/4557666.m3u8
+咖啡赛事·苏超 流浪者 vs 哈茨 [高清6·直播中],https://hello.ooo0ooo.top/play/4557666.m3u8
+咖啡赛事·英女足 利物浦女足 vs 水晶宫女足 [原声21·直播中],https://pul-tenm.gkykp.com/live/sd-1-4603761.m3u8?txSecret=16cff19e27d8ea44bfb991ea1bb31633&txTime=6B293F69
+咖啡赛事·英女足 利物浦女足 vs 水晶宫女足 [直播36·直播中],https://hello.ooo0ooo.top/live/4603761.m3u8
+咖啡赛事·英女足 利物浦女足 vs 水晶宫女足 [高清36·直播中],https://hello.ooo0ooo.top/play/4603761.m3u8
+咖啡赛事·英女足 曼联女足 vs 热刺女足 [原声27·直播中],https://pul-tenm.gkykp.com/live/sd-1-4603759.m3u8?txSecret=fd7a603113e0244c36033dc389a97945&txTime=6B293F69
+咖啡赛事·英女足 曼联女足 vs 热刺女足 [直播9·直播中],https://hello.ooo0ooo.top/live/4603759.m3u8
+咖啡赛事·英女足 曼联女足 vs 热刺女足 [高清9·直播中],https://hello.ooo0ooo.top/play/4603759.m3u8
+咖啡赛事·英女足 西汉姆联女足 vs 伯明翰女足 [原声22·直播中],https://pul-tenm.gkykp.com/live/sd-1-4603763.m3u8?txSecret=18ba71fc51e88ccd535f4a266c49b06c&txTime=6B293F69
+咖啡赛事·英女足 西汉姆联女足 vs 伯明翰女足 [直播35·直播中],https://hello.ooo0ooo.top/live/4603763.m3u8
+咖啡赛事·英女足 西汉姆联女足 vs 伯明翰女足 [高清35·直播中],https://hello.ooo0ooo.top/play/4603763.m3u8
+咖啡赛事·英篮超 曼彻斯特篮球 vs 纽卡斯尔 [原声29·直播中],https://pul-tenm.gkykp.com/live/sd-2-3935737.m3u8?txSecret=9b10eca2d97945e2eb1736bbbe9364c3&txTime=6B293F69
+咖啡赛事·英篮超 曼彻斯特篮球 vs 纽卡斯尔 [直播44·直播中],https://hello.ooo0ooo.top/live/3935737.m3u8
+咖啡赛事·英篮超 萨里89人 vs 伦敦雄狮 [原声54·直播中],https://pul-tenm.gkykp.com/live/sd-2-3935857.m3u8?txSecret=4cd6a92850922eadc81d3fb0380153be&txTime=6B293F69
+咖啡赛事·英篮超 萨里89人 vs 伦敦雄狮 [直播63·直播中],https://hello.ooo0ooo.top/live/3935857.m3u8
+咖啡赛事·英超 布莱顿 vs 伊普斯维奇 [原声12·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4558672.m3u8?txSecret=37fb192d3219d8b510f413c6ce3dc55b&txTime=6B293F69
+咖啡赛事·英超 布莱顿 vs 伊普斯维奇 [高清31·直播中],https://hello.ooo0ooo.top/play/4558672.m3u8
+咖啡赛事·英超 桑德兰 vs 水晶宫 [原声17·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4558685.m3u8?txSecret=8504acdfa983be7b8bfaf39f9ee8e44f&txTime=6B293F69
+咖啡赛事·英超 桑德兰 vs 水晶宫 [直播40·直播中],https://hello.ooo0ooo.top/live/4558685.m3u8
+咖啡赛事·英超 桑德兰 vs 水晶宫 [高清40·直播中],https://hello.ooo0ooo.top/play/4558685.m3u8
+咖啡赛事·英超 诺丁汉森林 vs 埃弗顿 [原声18·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4558825.m3u8?txSecret=5165cff4c4b0f004820ebdd09bac7668&txTime=6B293F69
+咖啡赛事·英超 诺丁汉森林 vs 埃弗顿 [直播39·直播中],https://hello.ooo0ooo.top/live/4558825.m3u8
+咖啡赛事·英超 诺丁汉森林 vs 埃弗顿 [高清39·直播中],https://hello.ooo0ooo.top/play/4558825.m3u8
+咖啡赛事·荷甲 坎布尔 vs 格罗宁根 [原声7·直播中],https://pul-tenm.gkykp.com/live/sd-1-4552291.m3u8?txSecret=c0f3a06cd1e8814fd15de46b7e2b4e2c&txTime=6B293F69
+咖啡赛事·荷甲 坎布尔 vs 格罗宁根 [直播28·直播中],https://hello.ooo0ooo.top/live/4552291.m3u8
+咖啡赛事·荷甲 坎布尔 vs 格罗宁根 [高清28·直播中],https://hello.ooo0ooo.top/play/4552291.m3u8
+咖啡赛事·荷甲 费耶诺德 vs 特温特 [原声14·直播中],https://pul-tenm.gkykp.com/live/sd-1-4552293.m3u8?txSecret=ef85f75673ee54001f188d75c2942eb1&txTime=6B293F69
+咖啡赛事·荷甲 费耶诺德 vs 特温特 [直播29·直播中],https://hello.ooo0ooo.top/live/4552293.m3u8
+咖啡赛事·荷甲 费耶诺德 vs 特温特 [高清29·直播中],https://hello.ooo0ooo.top/play/4552293.m3u8
+咖啡赛事·葡甲 雷克索斯 vs 法鲁人 [原声24·直播中],https://pul-tenm.gkykp.com/live/sd-1-4577974.m3u8?txSecret=e550be3b716780d586c6bfe13a637a29&txTime=6B293F69
+咖啡赛事·葡甲 雷克索斯 vs 法鲁人 [直播34·直播中],https://hello.ooo0ooo.top/live/4577974.m3u8
+咖啡赛事·葡甲 雷克索斯 vs 法鲁人 [高清34·直播中],https://hello.ooo0ooo.top/play/4577974.m3u8
+咖啡赛事·西甲 塞尔塔 vs 马竞 [原声30·直播中],https://pul-tenm.gkykp.com/live/hd-en-1-4565675.m3u8?txSecret=053d41e5355bb7c2e58819ddb2e4b0e5&txTime=6B293F69
+咖啡赛事·西甲 塞尔塔 vs 马竞 [直播12·直播中],https://hello.ooo0ooo.top/live/4565675.m3u8
+咖啡赛事·阿塞超 尼菲治巴库 vs FK卡巴拉 [原声49·直播中],https://pul-tenm.gkykp.com/live/sd-1-4595671.m3u8?txSecret=06e75129cbdcaa6c1e5d18e26867995a&txTime=6B293F69
+咖啡赛事·阿塞超 尼菲治巴库 vs FK卡巴拉 [直播71·直播中],https://hello.ooo0ooo.top/live/4595671.m3u8
+咖啡赛事·阿塞超 尼菲治巴库 vs FK卡巴拉 [高清71·直播中],https://hello.ooo0ooo.top/play/4595671.m3u8
 咪咕直播 𝟜𝕂-𝟙,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989#http://gslbserv.itv.cmvideo.cn:80/3000000010000005180/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000005180&livemode=1&stbId=YanG-1989#http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000010000015686&livemode=1&stbId=YanG-1989
 天元围棋,http://204.12.221.218:8181/3m1080p/gztywq.m3u8
 天津体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjtv5#http://38.75.136.137:98/gslb/dsdqpub/tjtv5.m3u8?auth=testpub
 山东体育,https://stream1.freetv.fun/shan-dong-ti-yu-8.m3u8#https://stream1.freetv.fun/shan-dong-ti-yu-19.m3u8#https://stream1.freetv.fun/shan-dong-ti-yu-4.m3u8
-广东体育,https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8#http://r.jdshipin.com/LiYdg#http://cdn2.163189.xyz/live/gdty/stream.m3u8#http://php.jdshipin.com/PLTV/iptv.php?id=gdty#http://php.jdshipin.com/TVOD/iptv.php?id=gdty
+广东体育,https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8#http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub#http://r.jdshipin.com/LiYdg#http://cdn2.163189.xyz/live/gdty/stream.m3u8#http://php.jdshipin.com/PLTV/iptv.php?id=gdty
 咪咕·晴彩竞技,http://gslbserv.itv.cmvideo.cn:80/3000000020000011528/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989#http://gslbservstudent.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989
 咪咕·晴彩篮球,http://gslbserv.itv.cmvideo.cn:80/3000000020000011529/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989#http://gslbservstudent.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011529&livemode=1&stbId=YanG-1989
 睛彩竞技,http://gslbserv.itv.cmvideo.cn/index.m3u8?channel-id=FifastbLive&Contentid=3000000020000011528&livemode=1&stbId=YanG-1989
@@ -252,6 +311,7 @@ NBA TV,http://23.237.104.106:8080/USA_NBA/index.m3u8
 金川乡村,http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
 铜梁,http://183.64.174.171:40123/ch1.m3u8?zzhongqd
 镇江二套社会民生,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
+长影频道,http://tpc.x3322.net:9901/tsfile/live/1010_1.m3u8
 长白山电视台,http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
 长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8
 陕西公共,http://ls.qingting.fm/live/1222.m3u8
@@ -403,6 +463,7 @@ Lanzhou Comprehensive News Channel,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 开化,http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed
 张掖,https://play.kankanlive.com/live/1720583434627241.m3u8
 文成,http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8#http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?#http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed
+新昌,https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 新沂,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
 新闻综合,https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8
 朝阳,http://120.76.248.139/live/bfgd/4200000282.m3u8
@@ -435,6 +496,7 @@ Lanzhou Comprehensive News Channel,https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
 重庆,http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
 金川,http://139.203.180.9:90/live/zhxw.m3u8#http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd
 铜陵,https://ls.qingting.fm/live/21303/64k.m3u8
+镇江,http://cm-wshls.homecdn.com/live/2aa50.m3u8
 长沙,http://ls.qingting.fm/live/4877.m3u8
 雅安,https://play.yunxya.com/channellive/xinwen.m3u8
 靖江,http://ls.qingting.fm/live/23797.m3u8
@@ -468,6 +530,7 @@ Fujian Straits TV,http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 Good 2,https://live.streamingfast.net/osmflivech2.m3u8
 Good TV,https://live.streamingfast.net/osmflivech1.m3u8
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
+Guizhou TV,https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 Hebei TV,https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Hunan Economy Channel,https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 Hunan Entertainment Channel,http://192.151.150.154/live/hnyl.m3u8
