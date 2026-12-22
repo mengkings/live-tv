@@ -1,10 +1,10 @@
 # 订阅状态
 
-- 更新时间：2026-12-23 00:47 (北京时间)
-- 频道：512 个，共 854 条源（每台最多 5 源可切换）
-- 超清(1080p+)源 42 条，高清(720p)源 72 条
+- 更新时间：2026-12-23 07:05 (北京时间)
+- 频道：511 个，共 858 条源（每台最多 5 源可切换）
+- 超清(1080p+)源 41 条，高清(720p)源 71 条
 - 咖啡赛事动态源 36 路并入「体育」分组（台名带咖啡赛事前缀）
-- 本轮耗时：236 秒
+- 本轮耗时：231 秒
 
 ## 重点台
 
@@ -20,7 +20,7 @@
 - https://iptv-org.github.io/iptv/countries/cn.m3u -> 159
 - https://iptv-org.github.io/iptv/countries/hk.m3u -> 18
 - https://iptv-org.github.io/iptv/countries/tw.m3u -> 31
-- https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u -> 317
+- https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u -> 323
 - https://cdn.jsdelivr.net/gh/YanG-1989/m3u@main/Gather.m3u -> 123
 - https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u -> 1616
 - https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u -> 82
