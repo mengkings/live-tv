@@ -1,2 +1,54 @@
 #EXTM3U x-tvg-url=""
-# 咖啡直播 动态订阅 生成于 2026-12-23 07:40 共0路
+# 咖啡直播 动态订阅 生成于 2026-12-23 15:33 共13路
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v403.jpg" group-title="咖啡直播·埃及超",埃及超 马斯里 vs 艾尔格纳 [直播2·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4614770.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/211-v534.jpg" group-title="咖啡直播·希腊杯",希腊杯 OFI克里特 vs 特里波利斯 [原声7·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4677206.m3u8?txSecret=24aaa7a6fa78e3cf1e374eb8be5c3f22&txTime=6B2D3AF0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/41-v170.jpg" group-title="咖啡直播·沙特甲",沙特甲 哈哲尔 vs 达马克 [直播41·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4602103.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v377.jpg" group-title="咖啡直播·土杯",土杯 卡拉古鲁克 vs 里泽体育 [直播9·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4676861.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v597.jpg" group-title="咖啡直播·希腊杯",希腊杯 基菲萨 vs 卡拉马塔 [原声4·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4677204.m3u8?txSecret=f429d3c39d63a666fea52bb44b30b4ce&txTime=6B2D3AF0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v386.jpg" group-title="咖啡直播·希腊杯",希腊杯 基菲萨 vs 卡拉马塔 [直播10·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4677204.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/uploads/avatars/default_archor.png" group-title="咖啡直播·阿联酋超",阿联酋超 阿治曼 vs 迪拜祈祷 [直播3·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4656939.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/207-v571.jpg" group-title="咖啡直播·埃及超",埃及超 马斯里 vs 艾尔格纳 [原声3·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4614770.m3u8?txSecret=26b188a95f9b5c4cc2c0d98181aceb35&txTime=6B2D3AF0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v624.jpg" group-title="咖啡直播·土杯",土杯 卡拉古鲁克 vs 里泽体育 [原声1·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4676861.m3u8?txSecret=5e07eb38ef5706c8bf92c2bdca0052ad&txTime=6B2D3AF0
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/828-v32.jpg" group-title="咖啡直播·希腊杯",希腊杯 OFI克里特 vs 特里波利斯 [高清12·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/4677206.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v367.jpg" group-title="咖啡直播·希腊杯",希腊杯 OFI克里特 vs 特里波利斯 [直播12·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4677206.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/825-v35.jpg" group-title="咖啡直播·土杯",土杯 卡拉古鲁克 vs 里泽体育 [高清9·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/4676861.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v562.jpg" group-title="咖啡直播·沙特甲",沙特甲 哈哲尔 vs 达马克 [原声5·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4602103.m3u8?txSecret=cea6e05726f31a81d5d334f71b2097c9&txTime=6B2D3AF0
