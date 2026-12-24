@@ -1,10 +1,54 @@
 #EXTM3U x-tvg-url=""
-# 咖啡直播 动态订阅 生成于 2026-12-24 08:22 共2路
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v452.jpg" group-title="咖啡直播·澳NBL",澳NBL 阿德莱德36人 vs 珀斯野猫 [直播3·直播中]
+# 咖啡直播 动态订阅 生成于 2026-12-24 15:50 共13路
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/2-v408.jpg" group-title="咖啡直播·埃及超",埃及超 亚历山大港联合 vs 泽德FC [直播2·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://hello.ooo0ooo.top/live/3925922.m3u8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v630.jpg" group-title="咖啡直播·澳NBL",澳NBL 阿德莱德36人 vs 珀斯野猫 [原声1·直播中]
+https://hello.ooo0ooo.top/live/4614773.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v399.jpg" group-title="咖啡直播·阿联酋超",阿联酋超 沙迦 vs 艾因 [直播4·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/hd-en-2-3925922.m3u8?txSecret=366cc97a88f7b0d2f09c5234b1abdd06&txTime=6B2E27A8
+https://hello.ooo0ooo.top/live/4656940.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/23-v286.jpg" group-title="咖啡直播·土杯",土杯 哥兹塔比 vs 乔鲁姆 [直播23·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4676846.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/820-v38.jpg" group-title="咖啡直播·阿联酋超",阿联酋超 沙迦 vs 艾因 [高清4·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/4656940.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/818-v41.jpg" group-title="咖啡直播·埃及超",埃及超 亚历山大港联合 vs 泽德FC [高清2·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/4614773.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/13-v365.jpg" group-title="咖啡直播·伊拉超",伊拉超 塔拉巴 vs 阿比尔 [直播13·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/4626225.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/839-v23.jpg" group-title="咖啡直播·土杯",土杯 哥兹塔比 vs 乔鲁姆 [高清23·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/4676846.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/215-v471.jpg" group-title="咖啡直播·阿联酋超",阿联酋超 沙迦 vs 艾因 [原声11·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4656940.m3u8?txSecret=25a0da0dc7066e2294f9a7b2eb295a88&txTime=6B2E90A8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/21-v292.jpg" group-title="咖啡直播·俄篮超",俄篮超 伊泽夫斯克 vs 格罗兹尼迪纳摩 [直播21·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3939793.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/206-v618.jpg" group-title="咖啡直播·埃及超",埃及超 亚历山大港联合 vs 泽德FC [原声2·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4614773.m3u8?txSecret=28666d503b6599bcfb422f6b664554f4&txTime=6B2E90A8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/212-v500.jpg" group-title="咖啡直播·俄篮超",俄篮超 伊泽夫斯克 vs 格罗兹尼迪纳摩 [原声8·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3939793.m3u8?txSecret=7bd56db447034a1883f16714833cbcb7&txTime=6B2E90A8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/213-v496.jpg" group-title="咖啡直播·伊拉超",伊拉超 塔拉巴 vs 阿比尔 [原声9·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4626225.m3u8?txSecret=df2237636e9336941ef05232be569ed8&txTime=6B2E90A8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/224-v344.jpg" group-title="咖啡直播·土杯",土杯 哥兹塔比 vs 乔鲁姆 [原声20·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-1-4676846.m3u8?txSecret=6faa3cf1b99643075f59345613008329&txTime=6B2E90A8
