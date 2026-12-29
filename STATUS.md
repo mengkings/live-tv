@@ -1,10 +1,10 @@
 # 订阅状态
 
-- 更新时间：2026-12-29 15:04 (北京时间)
-- 频道：508 个，共 855 条源（每台最多 5 源可切换）
-- 超清(1080p+)源 42 条，高清(720p)源 71 条
-- 咖啡赛事动态源 26 路并入「体育」分组（台名带咖啡赛事前缀）
-- 本轮耗时：231 秒
+- 更新时间：2026-12-30 01:17 (北京时间)
+- 频道：485 个，共 828 条源（每台最多 5 源可切换）
+- 超清(1080p+)源 42 条，高清(720p)源 73 条
+- 咖啡赛事动态源 10 路并入「体育」分组（台名带咖啡赛事前缀）
+- 本轮耗时：228 秒
 
 ## 重点台
 
@@ -20,11 +20,11 @@
 - https://iptv-org.github.io/iptv/countries/cn.m3u -> 159
 - https://iptv-org.github.io/iptv/countries/hk.m3u -> 25
 - https://iptv-org.github.io/iptv/countries/tw.m3u -> 35
-- https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u -> 335
+- https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u -> 299
 - https://cdn.jsdelivr.net/gh/YanG-1989/m3u@main/Gather.m3u -> 123
 - https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u -> 1616
 - https://cdn.jsdelivr.net/gh/fanmingming/live@main/tv/m3u/ipv6.m3u -> 82
 - https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u -> 0
 - https://cdn.jsdelivr.net/gh/yang-789/m3u@main/Migu.m3u -> 88
 - https://iptv-org.github.io/iptv/categories/sports.m3u (NBA only) -> 2
-- https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt -> 26
+- https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt -> 10
