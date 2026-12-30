@@ -1,54 +1,134 @@
 #EXTM3U x-tvg-url=""
-# 咖啡直播 动态订阅 生成于 2026-12-29 23:52 共13路
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/224-v355.jpg" group-title="咖啡直播·NBA发展联盟",NBA发展联盟 苏瀑天空力量 vs 撕裂之城混音 [原声20·直播中]
+# 咖啡直播 动态订阅 生成于 2026-12-30 05:15 共33路
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/9-v401.jpg" group-title="咖啡直播·NBA",NBA 火箭 vs 湖人 [直播9·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3958041.m3u8?txSecret=ef2732ff837698b9a95b039392d2b247&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/213-v518.jpg" group-title="咖啡直播·NCAA",NCAA 贝桑库克曼大学 vs 辛辛那提大学 [原声9·直播中]
+https://hello.ooo0ooo.top/live/3931912.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/222-v364.jpg" group-title="咖啡直播·NBA",NBA 火箭 vs 湖人 [原声18·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3953439.m3u8?txSecret=85bcb394891b72d02e2ac431e59d2f5b&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/212-v524.jpg" group-title="咖啡直播·NBA",NBA 公牛 vs 老鹰 [原声8·直播中]
+https://pul-tenm.gkykp.com/live/hd-en-2-3931912.m3u8?txSecret=6763c2c443da428bffd182e6c1e87276&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/8-v431.jpg" group-title="咖啡直播·NBA",NBA 篮网 vs 开拓者 [直播8·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/hd-en-2-3931904.m3u8?txSecret=d5d920bdb3613f275888447c6da38e78&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/223-v340.jpg" group-title="咖啡直播·NBA",NBA 快船 vs 步行者 [原声19·直播中]
+https://hello.ooo0ooo.top/live/3931910.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/224-v356.jpg" group-title="咖啡直播·NBA",NBA 76人 vs 国王 [原声20·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/hd-en-2-3931906.m3u8?txSecret=198ccbfbfe5b96493fad49ce6b1dc187&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/214-v477.jpg" group-title="咖啡直播·NCAA",NCAA 南卡罗来纳州立大学 vs 南卡罗莱纳大学 [原声10·直播中]
+https://pul-tenm.gkykp.com/live/hd-en-2-3931911.m3u8?txSecret=aa24ea30a270e86bc6cfc0f325ed586e&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v668.jpg" group-title="咖啡直播·NBA",NBA 篮网 vs 开拓者 [原声1·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3952580.m3u8?txSecret=18ac320346185dd376498120ee68b91d&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/221-v377.jpg" group-title="咖啡直播·NCAA",NCAA 雪城大学 vs 佛罗里达州立大学 [原声17·直播中]
+https://pul-tenm.gkykp.com/live/hd-en-2-3931910.m3u8?txSecret=045a8e482518079462af6d59dab82554&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/7-v437.jpg" group-title="咖啡直播·NBA",NBA 76人 vs 国王 [直播7·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3952183.m3u8?txSecret=76aae4c6e15a337d97a0165c9d182448&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/211-v562.jpg" group-title="咖啡直播·巴西甲",巴西甲 摩日达斯克鲁济斯 vs 巴西利亚 [原声7·直播中]
+https://hello.ooo0ooo.top/live/3931911.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/825-v59.jpg" group-title="咖啡直播·NBA",NBA 火箭 vs 湖人 [高清9·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939735.m3u8?txSecret=8e0fda821b910abbcd5ece91f4b775d4&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/215-v489.jpg" group-title="咖啡直播·NCAA",NCAA 缅因大学 vs 布朗大学 [原声11·直播中]
+https://hello.ooo0ooo.top/play/3931912.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/4-v426.jpg" group-title="咖啡直播·日篮B1",日篮B1 琉球黄金帝王 vs 三河海马 [直播4·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3952318.m3u8?txSecret=2491119667f0b99c9a509db3759e7b18&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/205-v666.jpg" group-title="咖啡直播·巴西甲",巴西甲 米纳斯 vs 博塔弗戈 [原声1·直播中]
+https://hello.ooo0ooo.top/live/3934861.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/3-v477.jpg" group-title="咖啡直播·日篮B1",日篮B1 滋贺湖 vs 京都创荣 [直播3·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939749.m3u8?txSecret=1700abeae8dcdeb0f01e4b16db9e9936&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/208-v635.jpg" group-title="咖啡直播·巴西甲",巴西甲 克鲁塞罗 vs 弗拉门戈 [原声4·直播中]
+https://hello.ooo0ooo.top/live/3934711.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/824-v63.jpg" group-title="咖啡直播·NBA",NBA 篮网 vs 开拓者 [高清8·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939789.m3u8?txSecret=0309cef7ab0febe7d18c2c8303e9deda&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v596.jpg" group-title="咖啡直播·巴西甲",巴西甲 科林蒂安 vs 卡西亚斯 [原声5·直播中]
+https://hello.ooo0ooo.top/play/3931910.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/823-v63.jpg" group-title="咖啡直播·NBA",NBA 76人 vs 国王 [高清7·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3939569.m3u8?txSecret=9e8b81b7b4b59f64e810c71ad160b51f&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/220-v386.jpg" group-title="咖啡直播·NCAA",NCAA 长岛大学 vs 佛罗里达大学 [原声16·直播中]
+https://hello.ooo0ooo.top/play/3931911.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/215-v491.jpg" group-title="咖啡直播·日篮B1",日篮B1 琉球黄金帝王 vs 三河海马 [原声11·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/sd-2-3951765.m3u8?txSecret=323e929c1d49e147bdea0fe22899c9d5&txTime=6B3598A8
-#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/222-v363.jpg" group-title="咖啡直播·NBA",NBA 魔术 vs 黄蜂 [原声18·直播中]
+https://pul-tenm.gkykp.com/live/sd-2-3934861.m3u8?txSecret=aa0aacf000536136d30454bb3a688971&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/6-v437.jpg" group-title="咖啡直播·日篮B1",日篮B1 大阪七福神 vs 北海道风神 [直播6·直播中]
 #EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://pul-tenm.gkykp.com/live/hd-en-2-3931905.m3u8?txSecret=98ae9a34db33e03258c1686a0b63c247&txTime=6B3598A8
+https://hello.ooo0ooo.top/live/3935010.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/10-v407.jpg" group-title="咖啡直播·日篮B1",日篮B1 富山松鸡 vs 三远新凤凰 [直播10·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3935131.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/820-v65.jpg" group-title="咖啡直播·日篮B1",日篮B1 琉球黄金帝王 vs 三河海马 [高清4·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/3934861.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/827-v52.jpg" group-title="咖啡直播·日篮B1",日篮B1 名古屋钻石海豚 vs 岛根魔术 [高清11·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/3935159.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/218-v436.jpg" group-title="咖啡直播·日篮B1",日篮B1 名古屋钻石海豚 vs 岛根魔术 [原声14·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3935159.m3u8?txSecret=b7f6c7318082f11e6ea79583b85d89e1&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/209-v598.jpg" group-title="咖啡直播·NCAA",NCAA 佩珀代因大学 vs 洛约拉马利蒙特大学 [原声5·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3953810.m3u8?txSecret=43f7349587f3c04b732793bad3f431fa&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/20-v313.jpg" group-title="咖啡直播·NCAA",NCAA 美国空军学院 vs 犹他大学 [直播20·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3951743.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/11-v403.jpg" group-title="咖啡直播·日篮B1",日篮B1 名古屋钻石海豚 vs 岛根魔术 [直播11·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3935159.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/211-v564.jpg" group-title="咖啡直播·NCAA",NCAA 美国空军学院 vs 犹他大学 [原声7·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3951743.m3u8?txSecret=5b915b77c0db8ee554c4de654ff2c8c0&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/206-v652.jpg" group-title="咖啡直播·NCAA",NCAA 圣地亚哥州立大学 vs 加州大学洛杉矶分校 [原声2·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3952132.m3u8?txSecret=ef9860b6fc1e3137ccf6c7bce298b90c&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/219-v410.jpg" group-title="咖啡直播·日篮B1",日篮B1 信州勇士 vs 川崎雷霆勇者 [原声15·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3935429.m3u8?txSecret=6621262c5b4d4f02da0856500e3678dc&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/19-v321.jpg" group-title="咖啡直播·NCAA",NCAA 佩珀代因大学 vs 洛约拉马利蒙特大学 [直播19·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3953810.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/15-v361.jpg" group-title="咖啡直播·NCAA",NCAA 圣地亚哥州立大学 vs 加州大学洛杉矶分校 [直播15·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3952132.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/216-v470.jpg" group-title="咖啡直播·日篮B1",日篮B1 大阪七福神 vs 北海道风神 [原声12·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3935010.m3u8?txSecret=4d9dc7dc24296164dbd9cbeca9af9a2c&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/826-v52.jpg" group-title="咖啡直播·日篮B1",日篮B1 富山松鸡 vs 三远新凤凰 [高清10·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/3935131.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/213-v521.jpg" group-title="咖啡直播·日篮B1",日篮B1 滋贺湖 vs 京都创荣 [原声9·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3934711.m3u8?txSecret=4f84fe2befa06095e56d7f5c39196afe&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/828-v53.jpg" group-title="咖啡直播·日篮B1",日篮B1 信州勇士 vs 川崎雷霆勇者 [高清12·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/3935429.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/217-v438.jpg" group-title="咖啡直播·日篮B1",日篮B1 富山松鸡 vs 三远新凤凰 [原声13·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://pul-tenm.gkykp.com/live/sd-2-3935131.m3u8?txSecret=c06ee4e2a78d85cf78c35e3bf7643af6&txTime=6B35E498
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/819-v67.jpg" group-title="咖啡直播·日篮B1",日篮B1 滋贺湖 vs 京都创荣 [高清3·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/3934711.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/822-v62.jpg" group-title="咖啡直播·日篮B1",日篮B1 大阪七福神 vs 北海道风神 [高清6·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/play/3935010.m3u8
+#EXTINF:-1 tvg-logo="https://kafeizhibo.cc/static/screenshots/12-v388.jpg" group-title="咖啡直播·日篮B1",日篮B1 信州勇士 vs 川崎雷霆勇者 [直播12·直播中]
+#EXTVLCOPT:http-referrer=https://kafeizhibo.cc/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://hello.ooo0ooo.top/live/3935429.m3u8
