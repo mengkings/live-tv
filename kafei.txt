@@ -1,7 +1,9 @@
-沙特超 拉斯永恒 vs 哈森姆 [原声3·直播中],https://pul-tenm.gkykp.com/live/sd-1-4599689.m3u8?txSecret=53b3c842006810af4a7f8fcbecebbe21&txTime=6B37D668
-沙特超 拉斯永恒 vs 哈森姆 [直播13·直播中],https://hello.ooo0ooo.top/live/4599689.m3u8
-沙特超 拉斯永恒 vs 哈森姆 [高清13·直播中],https://hello.ooo0ooo.top/play/4599689.m3u8
-伊拉超 纳夫特米桑 vs 卡帕拉 [直播7·直播中],https://hello.ooo0ooo.top/live/4626240.m3u8
-英篮超 谢菲尔德 vs 曼彻斯特篮球 [直播4·直播中],https://hello.ooo0ooo.top/live/3935738.m3u8
-英篮超 谢菲尔德 vs 曼彻斯特篮球 [原声4·直播中],https://pul-tenm.gkykp.com/live/sd-2-3935738.m3u8?txSecret=437ab1975dde7cbd6dda02631dcd6e55&txTime=6B37D668
-伊拉超 纳夫特米桑 vs 卡帕拉 [原声5·直播中],https://pul-tenm.gkykp.com/live/sd-1-4626240.m3u8?txSecret=cc4f35d83faed669bf164e66d6da87cb&txTime=6B37D668
+NBA 掘金 vs 森林狼 [直播5·直播中],https://hello.ooo0ooo.top/live/3931923.m3u8
+NBA 掘金 vs 森林狼 [原声4·直播中],https://pul-tenm.gkykp.com/live/hd-en-2-3931923.m3u8?txSecret=72fe523711ac545cb7e2aa3424a06cd9&txTime=6B382870
+NBA 掘金 vs 森林狼 [高清5·直播中],https://hello.ooo0ooo.top/play/3931923.m3u8
+NCAA 路易斯安那拉法叶分校 vs 乔治亚南方学院 [直播12·直播中],https://hello.ooo0ooo.top/live/3951487.m3u8
+NCAA 路易斯安那拉法叶分校 vs 乔治亚南方学院 [原声5·直播中],https://pul-tenm.gkykp.com/live/sd-2-3951487.m3u8?txSecret=2b50fbff36940142a9c0928b0a5a7745&txTime=6B382870
+NCAA 东北大学 vs 查尔斯顿大学 [原声3·直播中],https://pul-tenm.gkykp.com/live/sd-2-3952973.m3u8?txSecret=49484adc2ac87667dda0af47760390b3&txTime=6B382870
+NCAA 南犹他大学 vs 东华盛顿大学 [原声7·直播中],https://pul-tenm.gkykp.com/live/sd-2-3953701.m3u8?txSecret=ef77f408d2a2229ca07311513c1f7569&txTime=6B382870
+NCAA 东北大学 vs 查尔斯顿大学 [直播2·直播中],https://hello.ooo0ooo.top/live/3952973.m3u8
+NCAA 南犹他大学 vs 东华盛顿大学 [直播4·直播中],https://hello.ooo0ooo.top/live/3953701.m3u8
