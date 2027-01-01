@@ -1,20 +1,20 @@
 # 订阅状态
 
-- 更新时间：2027-01-02 01:25 (北京时间)
-- 频道：491 个，共 832 条源（每台最多 5 源可切换）
-- 超清(1080p+)源 44 条，高清(720p)源 74 条
-- 咖啡赛事动态源 16 路并入「体育」分组（台名带咖啡赛事前缀）
-- 本轮耗时：239 秒
+- 更新时间：2027-01-02 07:37 (北京时间)
+- 频道：489 个，共 834 条源（每台最多 5 源可切换）
+- 超清(1080p+)源 43 条，高清(720p)源 75 条
+- 咖啡赛事动态源 10 路并入「体育」分组（台名带咖啡赛事前缀）
+- 本轮耗时：223 秒
 
 ## 重点台
 
 - CCTV1: 5源 最高0p tier3
-- CCTV5: 2源 最高0p tier2
+- CCTV5: 3源 最高0p tier2
 - 山东体育: 3源 最高0p tier0（未验活保底）
 - 凤凰香港: 4源 最高1080p tier4
 - 凤凰资讯: 3源 最高0p tier0
 - 咪咕体育: 3台 7源（体育分类内，台名带咪咕前缀）（含未验活保底）
-- NBA: 10台（体育分类内，固定源少，赛事靠咖啡动态源兜底）
+- NBA: 1台（体育分类内，固定源少，赛事靠咖啡动态源兜底）
 
 ## 来源
 - https://iptv-org.github.io/iptv/countries/cn.m3u -> 161
@@ -27,4 +27,4 @@
 - https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u -> 0
 - https://cdn.jsdelivr.net/gh/yang-789/m3u@main/Migu.m3u -> 88
 - https://iptv-org.github.io/iptv/categories/sports.m3u (NBA only) -> 2
-- https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt -> 16
+- https://cdn.jsdelivr.net/gh/mengkings/live-tv@main/kafei.txt -> 10
